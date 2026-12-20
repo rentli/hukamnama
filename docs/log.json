@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-12-20",
+  "kind": "Rahao",
+  "gurmukhi": [
+   "ਹਉ ਬਲਿ ਬਲਿ ਜਾਉ ਰਮਈਆ ਕਾਰਨੇ ॥",
+   "ਕਾਰਨ ਕਵਨ ਅਬੋਲ ॥ ਰਹਾਉ ॥"
+  ],
+  "english": "I am a sacrifice, a sacrifice to the Lord. O Lord, why are You silent?",
+  "raag": "Raag Dhanaasree",
+  "writer": "Bhagat Ravi Daas Ji",
+  "ang": 694,
+  "checked": true
+ },
+ {
   "date": "2026-12-19",
   "kind": "Opening lines",
   "gurmukhi": [
