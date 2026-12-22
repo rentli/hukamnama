@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-12-22",
+  "kind": "Opening lines",
+  "gurmukhi": [
+   "ਸਤਿਗੁਰ ਤੇ ਜੋ ਮੁਹ ਫਿਰੇ ਸੇ ਬਧੇ ਦੁਖ ਸਹਾਹਿ ॥",
+   "ਫਿਰਿ ਫਿਰਿ ਮਿਲਣੁ ਨ ਪਾਇਨੀ ਜੰਮਹਿ ਤੈ ਮਰਿ ਜਾਹਿ ॥"
+  ],
+  "english": "Those who turn their faces away from the True Guru, suffer in sorrow and bondage. Again and again, they are born only to die; they cannot meet their Lord.",
+  "raag": "Raag Sorath",
+  "writer": "Guru Amar Daas Ji",
+  "ang": 645,
+  "checked": true
+ },
+ {
   "date": "2026-12-21",
   "kind": "Rahao",
   "gurmukhi": [
