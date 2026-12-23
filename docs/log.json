@@ -1,5 +1,18 @@
 [
  {
+  "date": "2026-12-23",
+  "kind": "Rahao",
+  "gurmukhi": [
+   "ਹੰਉ ਬਲਿਹਾਰੈ ਜਾਉ ਸਾਚੇ ਤੇਰੇ ਨਾਮ ਵਿਟਹੁ ॥",
+   "ਕਰਣ ਕਾਰਣ ਸਭਨਾ ਕਾ ਏਕੋ ਅਵਰੁ ਨ ਦੂਜਾ ਕੋਈ ॥੧॥ ਰਹਾਉ ॥"
+  ],
+  "english": "I am a sacrifice to Your Name, O True Lord. The One Lord is the Cause of causes; there is no other at all.",
+  "raag": "Raag Dhanaasree",
+  "writer": "Guru Amar Daas Ji",
+  "ang": 666,
+  "checked": true
+ },
+ {
   "date": "2026-12-22",
   "kind": "Opening lines",
   "gurmukhi": [
