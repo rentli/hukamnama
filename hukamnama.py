@@ -198,6 +198,9 @@ def build(day, banidb, sgpc, allow_alone):
         "writer": (info.get("writer") or {}).get("english") or "",
         "ang": lines[0].get("pageNo") or info["pageNo"],
         "checked": sgpc is not None,
+        "full": [{"g": v["verse"]["unicode"].strip(), "e": english_of(v),
+                  "heading": is_heading(v["verse"]["unicode"]),
+                  "chosen": any(v is c for c in lines)} for v in verses],
     }
 
 
@@ -386,11 +389,58 @@ td{{padding:8px 8px 8px 0;border-top:1px solid var(--line);vertical-align:top}}
 <h1>{title}</h1><p class="soft">{status}</p>
 <h2>One 13.3 inch screen</h2><div class="frame"><img src="single.png?{v}" alt="{alt}"></div>
 <h2>Two 13.3 inch screens</h2><div class="frame two"><img src="left.png?{v}" alt="Gurmukhi"><img src="right.png?{v}" alt="English"></div>
+<p><a href="full.html">Read the full Hukamnama</a></p>
 <h2>Compare it</h2><p>Check the lines against
 <a href="https://hs.sgpc.net/">SGPC</a> or <a href="https://www.sikhnet.com/hukam">SikhNet</a>.</p>
 <h2>Recent days</h2><table>{rows}</table>
 <p class="soft" style="margin-top:28px">Gurbani and translation from BaniDB by Khalis Foundation.</p></html>
 """
+
+
+FULL = """<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Hukamnama, {title}</title>
+<style>
+@font-face{{font-family:G;src:url(gurmukhi.ttf)}}
+:root{{color-scheme:light dark;--bg:#f6f3ec;--ink:#24231f;--soft:#6b665b;--line:#d8d2c4;--mark:#efe6d2}}
+@media(prefers-color-scheme:dark){{:root{{--bg:#1c1b18;--ink:#efebe2;--soft:#aaa597;--line:#3f3c35;--mark:#2d2a22}}}}
+body{{margin:0 auto;max-width:680px;padding:28px 18px 56px;background:var(--bg);color:var(--ink);
+font:18px/1.55 system-ui,sans-serif}}
+h1{{font-size:1.35rem;margin:0}}.soft{{color:var(--soft)}}a{{color:inherit}}
+.top{{border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:8px}}
+.l{{padding:14px 10px;border-bottom:1px solid var(--line)}}
+.g{{font-family:G,"Gurmukhi MN","Noto Sans Gurmukhi",sans-serif;font-size:1.45rem;line-height:1.7;font-weight:700}}
+.e{{margin-top:4px}}.h .g{{font-size:1.1rem;color:var(--soft)}}
+.c{{background:var(--mark);border-radius:8px}}.tag{{font-size:.8rem;color:var(--soft);margin-bottom:2px}}
+</style>
+<div class="top"><h1>{title}</h1><div class="soft">{source}</div>{note}</div>
+{lines}
+<p class="soft" style="margin-top:24px">Compare it with <a href="https://hs.sgpc.net/">SGPC</a>
+or <a href="https://www.sikhnet.com/hukam">SikhNet</a>.
+Gurbani and translation from BaniDB by Khalis Foundation.</p></html>
+"""
+
+
+def write_full(item):
+    when, source = labels(item)
+    rows, labelled = [], False
+    for line in item.get("full") or [{"g": g, "e": "", "heading": False, "chosen": True}
+                                     for g in item["gurmukhi"]]:
+        cls = "l" + (" h" if line["heading"] else "") + (" c" if line["chosen"] else "")
+        tag = ""
+        if line["chosen"] and not labelled:
+            tag, labelled = f'<div class="tag">{html.escape(item["kind"])}, shown on the screen</div>', True
+        # keep each ॥ and verse number on the same line as the word before it
+        gurbani = re.sub(r"\s+(?=[॥।੦-੯])", "\u00a0", html.escape(line["g"]))
+        english = f'<div class="e">{html.escape(line["e"])}</div>' if line["e"] else ""
+        rows.append(f'<div class="{cls}">{tag}<div class="g" lang="pa">{gurbani}</div>{english}</div>')
+    note = "" if item.get("checked") else '<div class="soft">Not yet checked with SGPC.</div>'
+    (OUT / "full.html").write_text(FULL.format(
+        title=html.escape(when), source=html.escape(source), note=note, lines="\n".join(rows)),
+        encoding="utf-8")
+    font = OUT / "gurmukhi.ttf"
+    if not font.exists():
+        font.write_bytes(GURMUKHI.read_bytes())
 
 
 def write_page(item, status, log):
@@ -459,6 +509,7 @@ def run(now):
     else:
         status = f"Showing an earlier day. {problem or 'The next one is not ready yet'}."
     write_page(current, status, log[:14])
+    write_full(current)
 
 
 if __name__ == "__main__":
