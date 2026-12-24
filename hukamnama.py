@@ -475,7 +475,7 @@ def run(now):
     problem = None
     for day in (today, today - dt.timedelta(days=1)):
         have = current and dt.date.fromisoformat(current["date"])
-        if have and (have > day or (have == day and current["checked"])):
+        if have and (have > day or (have == day and current["checked"] and "full" in current)):
             break
         try:
             alone = day < today or now.astimezone(dt.timezone.utc).hour >= ALONE_AFTER_UTC
