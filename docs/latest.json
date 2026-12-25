@@ -1,78 +1,79 @@
 {
- "date": "2026-12-24",
- "kind": "Rahao",
+ "date": "2026-12-25",
+ "kind": "Opening lines",
  "gurmukhi": [
-  "ਹਰਿ ਕੀ ਅਕਥ ਕਥਾ ਸੁਨਹੁ ਜਨ ਭਾਈ ਜਿਤੁ ਸਹਸਾ ਦੂਖ ਭੂਖ ਸਭ ਲਹਿ ਜਾਇ ॥੧॥ ਰਹਾਉ ॥"
+  "ਰਾਜ ਕਪਟੰ ਰੂਪ ਕਪਟੰ ਧਨ ਕਪਟੰ ਕੁਲ ਗਰਬਤਹ ॥",
+  "ਸੰਚੰਤਿ ਬਿਖਿਆ ਛਲੰ ਛਿਦ੍ਰੰ ਨਾਨਕ ਬਿਨੁ ਹਰਿ ਸੰਗਿ ਨ ਚਾਲਤੇ ॥੧॥"
  ],
- "english": "Listen, O humble Siblings of Destiny, to the Unspoken Speech of the Lord; it removes all anxiety, pain and hunger.",
- "raag": "Raag Soohee",
- "writer": "Guru Raam Daas Ji",
- "ang": 733,
+ "english": "Power is fraudulent, beauty is fraudulent, and wealth is fraudulent, as is pride of ancestry. One may gather poison through deception and fraud, O Nanak, but without the Lord, nothing shall go along with him in the end.",
+ "raag": "Raag Jaithsree",
+ "writer": "Guru Arjan Dev Ji",
+ "ang": 708,
  "checked": true,
  "full": [
   {
-   "g": "ਸੂਹੀ ਮਹਲਾ ੪ ਘਰੁ ੬",
-   "e": "Soohee, Fourth Mehla, Sixth House:",
+   "g": "ਸਲੋਕ ॥",
+   "e": "Shalok:",
    "heading": true,
    "chosen": false
   },
   {
-   "g": "ੴ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ॥",
-   "e": "One Universal Creator God. By The Grace Of The True Guru:",
-   "heading": true,
-   "chosen": false
-  },
-  {
-   "g": "ਨੀਚ ਜਾਤਿ ਹਰਿ ਜਪਤਿਆ ਉਤਮ ਪਦਵੀ ਪਾਇ ॥",
-   "e": "When someone of low social class chants the Lord's Name, he obtains the state of highest dignity.",
-   "heading": false,
-   "chosen": false
-  },
-  {
-   "g": "ਪੂਛਹੁ ਬਿਦਰ ਦਾਸੀ ਸੁਤੈ ਕਿਸਨੁ ਉਤਰਿਆ ਘਰਿ ਜਿਸੁ ਜਾਇ ॥੧॥",
-   "e": "Go and ask Bidar, the son of a maid; Krishna himself stayed in his house.",
-   "heading": false,
-   "chosen": false
-  },
-  {
-   "g": "ਹਰਿ ਕੀ ਅਕਥ ਕਥਾ ਸੁਨਹੁ ਜਨ ਭਾਈ ਜਿਤੁ ਸਹਸਾ ਦੂਖ ਭੂਖ ਸਭ ਲਹਿ ਜਾਇ ॥੧॥ ਰਹਾਉ ॥",
-   "e": "Listen, O humble Siblings of Destiny, to the Unspoken Speech of the Lord; it removes all anxiety, pain and hunger.",
+   "g": "ਰਾਜ ਕਪਟੰ ਰੂਪ ਕਪਟੰ ਧਨ ਕਪਟੰ ਕੁਲ ਗਰਬਤਹ ॥",
+   "e": "Power is fraudulent, beauty is fraudulent, and wealth is fraudulent, as is pride of ancestry.",
    "heading": false,
    "chosen": true
   },
   {
-   "g": "ਰਵਿਦਾਸੁ ਚਮਾਰੁ ਉਸਤਤਿ ਕਰੇ ਹਰਿ ਕੀਰਤਿ ਨਿਮਖ ਇਕ ਗਾਇ ॥",
-   "e": "Ravi Daas, the leather-worker, praised the Lord, and sang the Kirtan of His Praises each and every instant.",
+   "g": "ਸੰਚੰਤਿ ਬਿਖਿਆ ਛਲੰ ਛਿਦ੍ਰੰ ਨਾਨਕ ਬਿਨੁ ਹਰਿ ਸੰਗਿ ਨ ਚਾਲਤੇ ॥੧॥",
+   "e": "One may gather poison through deception and fraud, O Nanak, but without the Lord, nothing shall go along with him in the end.",
+   "heading": false,
+   "chosen": true
+  },
+  {
+   "g": "ਪੇਖੰਦੜੋ ਕੀ ਭੁਲੁ ਤੁੰਮਾ ਦਿਸਮੁ ਸੋਹਣਾ ॥",
+   "e": "Beholding the bitter melon, he is deceived, since it appears so pretty",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਪਤਿਤ ਜਾਤਿ ਉਤਮੁ ਭਇਆ ਚਾਰਿ ਵਰਨ ਪਏ ਪਗਿ ਆਇ ॥੨॥",
-   "e": "Although he was of low social status, he was exalted and elevated, and people of all four castes came and bowed at his feet.",
+   "g": "ਅਢੁ ਨ ਲਹੰਦੜੋ ਮੁਲੁ ਨਾਨਕ ਸਾਥਿ ਨ ਜੁਲਈ ਮਾਇਆ ॥੨॥",
+   "e": "But it is not worth even a shell, O Nanak; the riches of Maya will not go along with anyone.",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਨਾਮਦੇਅ ਪ੍ਰੀਤਿ ਲਗੀ ਹਰਿ ਸੇਤੀ ਲੋਕੁ ਛੀਪਾ ਕਹੈ ਬੁਲਾਇ ॥",
-   "e": "Naam Dayv loved the Lord; the people called him a fabric dyer.",
+   "g": "ਪਉੜੀ ॥",
+   "e": "Pauree:",
+   "heading": true,
+   "chosen": false
+  },
+  {
+   "g": "ਚਲਦਿਆ ਨਾਲਿ ਨ ਚਲੈ ਸੋ ਕਿਉ ਸੰਜੀਐ ॥",
+   "e": "It shall not go along with you when you depart - why do you bother to collect it?",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਖਤ੍ਰੀ ਬ੍ਰਾਹਮਣ ਪਿਠਿ ਦੇ ਛੋਡੇ ਹਰਿ ਨਾਮਦੇਉ ਲੀਆ ਮੁਖਿ ਲਾਇ ॥੩॥",
-   "e": "The Lord turned His back on the high-class Kh'shaatriyas and Brahmins, and showed His face to Naam Dayv.",
+   "g": "ਤਿਸ ਕਾ ਕਹੁ ਕਿਆ ਜਤਨੁ ਜਿਸ ਤੇ ਵੰਜੀਐ ॥",
+   "e": "Tell me, why do you try so hard to acquire that which you must leave behind in the end?",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਜਿਤਨੇ ਭਗਤ ਹਰਿ ਸੇਵਕਾ ਮੁਖਿ ਅਠਸਠਿ ਤੀਰਥ ਤਿਨ ਤਿਲਕੁ ਕਢਾਇ ॥",
-   "e": "All of the devotees and servants of the Lord have the tilak, the ceremonial mark, applied to their foreheads at the sixty-eight sacred shrines of pilgrimage.",
+   "g": "ਹਰਿ ਬਿਸਰਿਐ ਕਿਉ ਤ੍ਰਿਪਤਾਵੈ ਨਾ ਮਨੁ ਰੰਜੀਐ ॥",
+   "e": "Forgetting the Lord, how can you be satisfied? Your mind cannot be pleased.",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਜਨੁ ਨਾਨਕੁ ਤਿਨ ਕਉ ਅਨਦਿਨੁ ਪਰਸੇ ਜੇ ਕ੍ਰਿਪਾ ਕਰੇ ਹਰਿ ਰਾਇ ॥੪॥੧॥੮॥",
-   "e": "Servant Nanak shall touch their feet night and day, if the Lord, the King, grants His Grace.",
+   "g": "ਪ੍ਰਭੂ ਛੋਡਿ ਅਨ ਲਾਗੈ ਨਰਕਿ ਸਮੰਜੀਐ ॥",
+   "e": "One who forsakes God, and attaches himself to another, shall be immersed in hell.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਹੋਹੁ ਕ੍ਰਿਪਾਲ ਦਇਆਲ ਨਾਨਕ ਭਉ ਭੰਜੀਐ ॥੧੦॥",
+   "e": "Be kind and compassionate to Nanak, O Lord, and dispel his fear.",
    "heading": false,
    "chosen": false
   }

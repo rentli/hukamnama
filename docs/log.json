@@ -1,5 +1,86 @@
 [
  {
+  "date": "2026-12-25",
+  "kind": "Opening lines",
+  "gurmukhi": [
+   "ਰਾਜ ਕਪਟੰ ਰੂਪ ਕਪਟੰ ਧਨ ਕਪਟੰ ਕੁਲ ਗਰਬਤਹ ॥",
+   "ਸੰਚੰਤਿ ਬਿਖਿਆ ਛਲੰ ਛਿਦ੍ਰੰ ਨਾਨਕ ਬਿਨੁ ਹਰਿ ਸੰਗਿ ਨ ਚਾਲਤੇ ॥੧॥"
+  ],
+  "english": "Power is fraudulent, beauty is fraudulent, and wealth is fraudulent, as is pride of ancestry. One may gather poison through deception and fraud, O Nanak, but without the Lord, nothing shall go along with him in the end.",
+  "raag": "Raag Jaithsree",
+  "writer": "Guru Arjan Dev Ji",
+  "ang": 708,
+  "checked": true,
+  "full": [
+   {
+    "g": "ਸਲੋਕ ॥",
+    "e": "Shalok:",
+    "heading": true,
+    "chosen": false
+   },
+   {
+    "g": "ਰਾਜ ਕਪਟੰ ਰੂਪ ਕਪਟੰ ਧਨ ਕਪਟੰ ਕੁਲ ਗਰਬਤਹ ॥",
+    "e": "Power is fraudulent, beauty is fraudulent, and wealth is fraudulent, as is pride of ancestry.",
+    "heading": false,
+    "chosen": true
+   },
+   {
+    "g": "ਸੰਚੰਤਿ ਬਿਖਿਆ ਛਲੰ ਛਿਦ੍ਰੰ ਨਾਨਕ ਬਿਨੁ ਹਰਿ ਸੰਗਿ ਨ ਚਾਲਤੇ ॥੧॥",
+    "e": "One may gather poison through deception and fraud, O Nanak, but without the Lord, nothing shall go along with him in the end.",
+    "heading": false,
+    "chosen": true
+   },
+   {
+    "g": "ਪੇਖੰਦੜੋ ਕੀ ਭੁਲੁ ਤੁੰਮਾ ਦਿਸਮੁ ਸੋਹਣਾ ॥",
+    "e": "Beholding the bitter melon, he is deceived, since it appears so pretty",
+    "heading": false,
+    "chosen": false
+   },
+   {
+    "g": "ਅਢੁ ਨ ਲਹੰਦੜੋ ਮੁਲੁ ਨਾਨਕ ਸਾਥਿ ਨ ਜੁਲਈ ਮਾਇਆ ॥੨॥",
+    "e": "But it is not worth even a shell, O Nanak; the riches of Maya will not go along with anyone.",
+    "heading": false,
+    "chosen": false
+   },
+   {
+    "g": "ਪਉੜੀ ॥",
+    "e": "Pauree:",
+    "heading": true,
+    "chosen": false
+   },
+   {
+    "g": "ਚਲਦਿਆ ਨਾਲਿ ਨ ਚਲੈ ਸੋ ਕਿਉ ਸੰਜੀਐ ॥",
+    "e": "It shall not go along with you when you depart - why do you bother to collect it?",
+    "heading": false,
+    "chosen": false
+   },
+   {
+    "g": "ਤਿਸ ਕਾ ਕਹੁ ਕਿਆ ਜਤਨੁ ਜਿਸ ਤੇ ਵੰਜੀਐ ॥",
+    "e": "Tell me, why do you try so hard to acquire that which you must leave behind in the end?",
+    "heading": false,
+    "chosen": false
+   },
+   {
+    "g": "ਹਰਿ ਬਿਸਰਿਐ ਕਿਉ ਤ੍ਰਿਪਤਾਵੈ ਨਾ ਮਨੁ ਰੰਜੀਐ ॥",
+    "e": "Forgetting the Lord, how can you be satisfied? Your mind cannot be pleased.",
+    "heading": false,
+    "chosen": false
+   },
+   {
+    "g": "ਪ੍ਰਭੂ ਛੋਡਿ ਅਨ ਲਾਗੈ ਨਰਕਿ ਸਮੰਜੀਐ ॥",
+    "e": "One who forsakes God, and attaches himself to another, shall be immersed in hell.",
+    "heading": false,
+    "chosen": false
+   },
+   {
+    "g": "ਹੋਹੁ ਕ੍ਰਿਪਾਲ ਦਇਆਲ ਨਾਨਕ ਭਉ ਭੰਜੀਐ ॥੧੦॥",
+    "e": "Be kind and compassionate to Nanak, O Lord, and dispel his fear.",
+    "heading": false,
+    "chosen": false
+   }
+  ]
+ },
+ {
   "date": "2026-12-24",
   "kind": "Rahao",
   "gurmukhi": [
