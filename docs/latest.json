@@ -1,79 +1,282 @@
 {
- "date": "2026-12-25",
- "kind": "Opening lines",
+ "date": "2026-12-26",
+ "kind": "Rahao",
  "gurmukhi": [
-  "ਰਾਜ ਕਪਟੰ ਰੂਪ ਕਪਟੰ ਧਨ ਕਪਟੰ ਕੁਲ ਗਰਬਤਹ ॥",
-  "ਸੰਚੰਤਿ ਬਿਖਿਆ ਛਲੰ ਛਿਦ੍ਰੰ ਨਾਨਕ ਬਿਨੁ ਹਰਿ ਸੰਗਿ ਨ ਚਾਲਤੇ ॥੧॥"
+  "ਆਇ ਮਿਲੁ ਗੁਰਸਿਖ ਆਇ ਮਿਲੁ ਤੂ ਮੇਰੇ ਗੁਰੂ ਕੇ ਪਿਆਰੇ ॥ ਰਹਾਉ ॥"
  ],
- "english": "Power is fraudulent, beauty is fraudulent, and wealth is fraudulent, as is pride of ancestry. One may gather poison through deception and fraud, O Nanak, but without the Lord, nothing shall go along with him in the end.",
- "raag": "Raag Jaithsree",
- "writer": "Guru Arjan Dev Ji",
- "ang": 708,
+ "english": "Come, join with me, O Sikh of the Guru, come and join with me. You are my Guru's Beloved.",
+ "raag": "Raag Tilang",
+ "writer": "Guru Raam Daas Ji",
+ "ang": 725,
  "checked": true,
  "full": [
   {
-   "g": "ਸਲੋਕ ॥",
-   "e": "Shalok:",
+   "g": "ਤਿਲੰਗ ਮਹਲਾ ੪ ॥",
+   "e": "Tilang, Fourth Mehla:",
    "heading": true,
    "chosen": false
   },
   {
-   "g": "ਰਾਜ ਕਪਟੰ ਰੂਪ ਕਪਟੰ ਧਨ ਕਪਟੰ ਕੁਲ ਗਰਬਤਹ ॥",
-   "e": "Power is fraudulent, beauty is fraudulent, and wealth is fraudulent, as is pride of ancestry.",
+   "g": "ਹਰਿ ਕੀਆ ਕਥਾ ਕਹਾਣੀਆ ਗੁਰਿ ਮੀਤਿ ਸੁਣਾਈਆ ॥",
+   "e": "The Guru, my friend, has told me the stories and the sermon of the Lord.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਬਲਿਹਾਰੀ ਗੁਰ ਆਪਣੇ ਗੁਰ ਕਉ ਬਲਿ ਜਾਈਆ ॥੧॥",
+   "e": "I am a sacrifice to my Guru; to the Guru, I am a sacrifice.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਆਇ ਮਿਲੁ ਗੁਰਸਿਖ ਆਇ ਮਿਲੁ ਤੂ ਮੇਰੇ ਗੁਰੂ ਕੇ ਪਿਆਰੇ ॥ ਰਹਾਉ ॥",
+   "e": "Come, join with me, O Sikh of the Guru, come and join with me. You are my Guru's Beloved.",
    "heading": false,
    "chosen": true
   },
   {
-   "g": "ਸੰਚੰਤਿ ਬਿਖਿਆ ਛਲੰ ਛਿਦ੍ਰੰ ਨਾਨਕ ਬਿਨੁ ਹਰਿ ਸੰਗਿ ਨ ਚਾਲਤੇ ॥੧॥",
-   "e": "One may gather poison through deception and fraud, O Nanak, but without the Lord, nothing shall go along with him in the end.",
-   "heading": false,
-   "chosen": true
-  },
-  {
-   "g": "ਪੇਖੰਦੜੋ ਕੀ ਭੁਲੁ ਤੁੰਮਾ ਦਿਸਮੁ ਸੋਹਣਾ ॥",
-   "e": "Beholding the bitter melon, he is deceived, since it appears so pretty",
+   "g": "ਹਰਿ ਕੇ ਗੁਣ ਹਰਿ ਭਾਵਦੇ ਸੇ ਗੁਰੂ ਤੇ ਪਾਏ ॥",
+   "e": "The Glorious Praises of the Lord are pleasing to the Lord; I have obtained them from the Guru.",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਅਢੁ ਨ ਲਹੰਦੜੋ ਮੁਲੁ ਨਾਨਕ ਸਾਥਿ ਨ ਜੁਲਈ ਮਾਇਆ ॥੨॥",
-   "e": "But it is not worth even a shell, O Nanak; the riches of Maya will not go along with anyone.",
+   "g": "ਜਿਨ ਗੁਰ ਕਾ ਭਾਣਾ ਮੰਨਿਆ ਤਿਨ ਘੁਮਿ ਘੁਮਿ ਜਾਏ ॥੨॥",
+   "e": "I am a sacrifice, a sacrifice to those who surrender to, and obey the Guru's Will.",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਪਉੜੀ ॥",
-   "e": "Pauree:",
-   "heading": true,
-   "chosen": false
-  },
-  {
-   "g": "ਚਲਦਿਆ ਨਾਲਿ ਨ ਚਲੈ ਸੋ ਕਿਉ ਸੰਜੀਐ ॥",
-   "e": "It shall not go along with you when you depart - why do you bother to collect it?",
+   "g": "ਜਿਨ ਸਤਿਗੁਰੁ ਪਿਆਰਾ ਦੇਖਿਆ ਤਿਨ ਕਉ ਹਉ ਵਾਰੀ ॥",
+   "e": "I am dedicated and devoted to those who gaze upon the Beloved True Guru.",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਤਿਸ ਕਾ ਕਹੁ ਕਿਆ ਜਤਨੁ ਜਿਸ ਤੇ ਵੰਜੀਐ ॥",
-   "e": "Tell me, why do you try so hard to acquire that which you must leave behind in the end?",
+   "g": "ਜਿਨ ਗੁਰ ਕੀ ਕੀਤੀ ਚਾਕਰੀ ਤਿਨ ਸਦ ਬਲਿਹਾਰੀ ॥੩॥",
+   "e": "I am forever a sacrifice to those who perform service for the Guru.",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਹਰਿ ਬਿਸਰਿਐ ਕਿਉ ਤ੍ਰਿਪਤਾਵੈ ਨਾ ਮਨੁ ਰੰਜੀਐ ॥",
-   "e": "Forgetting the Lord, how can you be satisfied? Your mind cannot be pleased.",
+   "g": "ਹਰਿ ਹਰਿ ਤੇਰਾ ਨਾਮੁ ਹੈ ਦੁਖ ਮੇਟਣਹਾਰਾ ॥",
+   "e": "Your Name, O Lord, Har, Har, is the Destroyer of sorrow.",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਪ੍ਰਭੂ ਛੋਡਿ ਅਨ ਲਾਗੈ ਨਰਕਿ ਸਮੰਜੀਐ ॥",
-   "e": "One who forsakes God, and attaches himself to another, shall be immersed in hell.",
+   "g": "ਗੁਰ ਸੇਵਾ ਤੇ ਪਾਈਐ ਗੁਰਮੁਖਿ ਨਿਸਤਾਰਾ ॥੪॥",
+   "e": "Serving the Guru, it is obtained, and as Gurmukh, one is emancipated.",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਹੋਹੁ ਕ੍ਰਿਪਾਲ ਦਇਆਲ ਨਾਨਕ ਭਉ ਭੰਜੀਐ ॥੧੦॥",
-   "e": "Be kind and compassionate to Nanak, O Lord, and dispel his fear.",
+   "g": "ਜੋ ਹਰਿ ਨਾਮੁ ਧਿਆਇਦੇ ਤੇ ਜਨ ਪਰਵਾਨਾ ॥",
+   "e": "Those humble beings who meditate on the Lord's Name, are celebrated and acclaimed.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਤਿਨ ਵਿਟਹੁ ਨਾਨਕੁ ਵਾਰਿਆ ਸਦਾ ਸਦਾ ਕੁਰਬਾਨਾ ॥੫॥",
+   "e": "Nanak is a sacrifice to them, forever and ever a devoted sacrifice.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਸਾ ਹਰਿ ਤੇਰੀ ਉਸਤਤਿ ਹੈ ਜੋ ਹਰਿ ਪ੍ਰਭ ਭਾਵੈ ॥",
+   "e": "O Lord, that alone is Praise to You, which is pleasing to Your Will, O Lord God.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਜੋ ਗੁਰਮੁਖਿ ਪਿਆਰਾ ਸੇਵਦੇ ਤਿਨ ਹਰਿ ਫਲੁ ਪਾਵੈ ॥੬॥",
+   "e": "Those Gurmukhs, who serve their Beloved Lord, obtain Him as their reward.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਜਿਨਾ ਹਰਿ ਸੇਤੀ ਪਿਰਹੜੀ ਤਿਨਾ ਜੀਅ ਪ੍ਰਭ ਨਾਲੇ ॥",
+   "e": "Those who cherish love for the Lord, their souls are always with God.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਓਇ ਜਪਿ ਜਪਿ ਪਿਆਰਾ ਜੀਵਦੇ ਹਰਿ ਨਾਮੁ ਸਮਾਲੇ ॥੭॥",
+   "e": "Chanting and meditating on their Beloved, they live in, and gather in, the Lord's Name.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਜਿਨ ਗੁਰਮੁਖਿ ਪਿਆਰਾ ਸੇਵਿਆ ਤਿਨ ਕਉ ਘੁਮਿ ਜਾਇਆ ॥",
+   "e": "I am a sacrifice to those Gurmukhs who serve their Beloved Lord.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਓਇ ਆਪਿ ਛੁਟੇ ਪਰਵਾਰ ਸਿਉ ਸਭੁ ਜਗਤੁ ਛਡਾਇਆ ॥੮॥",
+   "e": "They themselves are saved, along with their families, and through them, all the world is saved.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਗੁਰਿ ਪਿਆਰੈ ਹਰਿ ਸੇਵਿਆ ਗੁਰੁ ਧੰਨੁ ਗੁਰੁ ਧੰਨੋ ॥",
+   "e": "My Beloved Guru serves the Lord. Blessed is the Guru, Blessed is the Guru.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਗੁਰਿ ਹਰਿ ਮਾਰਗੁ ਦਸਿਆ ਗੁਰ ਪੁੰਨੁ ਵਡ ਪੁੰਨੋ ॥੯॥",
+   "e": "The Guru has shown me the Lord's Path; the Guru has done the greatest good deed.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਜੋ ਗੁਰਸਿਖ ਗੁਰੁ ਸੇਵਦੇ ਸੇ ਪੁੰਨ ਪਰਾਣੀ ॥",
+   "e": "Those Sikhs of the Guru, who serve the Guru, are the most blessed beings.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਜਨੁ ਨਾਨਕੁ ਤਿਨ ਕਉ ਵਾਰਿਆ ਸਦਾ ਸਦਾ ਕੁਰਬਾਣੀ ॥੧੦॥",
+   "e": "Servant Nanak is a sacrifice to them; He is forever and ever a sacrifice.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਗੁਰਮੁਖਿ ਸਖੀ ਸਹੇਲੀਆ ਸੇ ਆਪਿ ਹਰਿ ਭਾਈਆ ॥",
+   "e": "The Lord Himself is pleased with the Gurmukhs, the fellowship of the companions.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਹਰਿ ਦਰਗਹ ਪੈਨਾਈਆ ਹਰਿ ਆਪਿ ਗਲਿ ਲਾਈਆ ॥੧੧॥",
+   "e": "In the Lord's Court, they are given robes of honor, and the Lord Himself hugs them close in His embrace.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਜੋ ਗੁਰਮੁਖਿ ਨਾਮੁ ਧਿਆਇਦੇ ਤਿਨ ਦਰਸਨੁ ਦੀਜੈ ॥",
+   "e": "Please bless me with the Blessed Vision of the Darshan of those Gurmukhs, who meditate on the Naam, the Name of the Lord.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਹਮ ਤਿਨ ਕੇ ਚਰਣ ਪਖਾਲਦੇ ਧੂੜਿ ਘੋਲਿ ਘੋਲਿ ਪੀਜੈ ॥੧੨॥",
+   "e": "I wash their feet, and drink in the dust of their feet, dissolved in the wash water.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਪਾਨ ਸੁਪਾਰੀ ਖਾਤੀਆ ਮੁਖਿ ਬੀੜੀਆ ਲਾਈਆ ॥",
+   "e": "Those who eat betel nuts and betel leaf and smoke intoxicants,",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਹਰਿ ਹਰਿ ਕਦੇ ਨ ਚੇਤਿਓ ਜਮਿ ਪਕੜਿ ਚਲਾਈਆ ॥੧੩॥",
+   "e": "but do not contemplate the Lord, Har, Har - the Messenger of Death will seize them and take them away.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਜਿਨ ਹਰਿ ਨਾਮਾ ਹਰਿ ਚੇਤਿਆ ਹਿਰਦੈ ਉਰਿ ਧਾਰੇ ॥ ਤਿਨ ਜਮੁ ਨੇੜਿ ਨ ਆਵਈ ਗੁਰਸਿਖ ਗੁਰ ਪਿਆਰੇ ॥੧੪॥",
+   "e": "The Messenger of Death does not even approach those who contemplate the Name of the Lord, Har, Har, and keep Him enshrined in their hearts. The Guru's Sikhs are the Guru's Beloveds.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਹਰਿ ਕਾ ਨਾਮੁ ਨਿਧਾਨੁ ਹੈ ਕੋਈ ਗੁਰਮੁਖਿ ਜਾਣੈ ॥",
+   "e": "The Name of the Lord is a treasure, known only to the few Gurmukhs.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਨਾਨਕ ਜਿਨ ਸਤਿਗੁਰੁ ਭੇਟਿਆ ਰੰਗਿ ਰਲੀਆ ਮਾਣੈ ॥੧੫॥",
+   "e": "O Nanak, those who meet with the True Guru, enjoy peace and pleasure.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਸਤਿਗੁਰੁ ਦਾਤਾ ਆਖੀਐ ਤੁਸਿ ਕਰੇ ਪਸਾਓ ॥",
+   "e": "The True Guru is called the Giver; in His Mercy, He grants His Grace.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਹਉ ਗੁਰ ਵਿਟਹੁ ਸਦ ਵਾਰਿਆ ਜਿਨਿ ਦਿਤੜਾ ਨਾਓ ॥੧੬॥",
+   "e": "I am forever a sacrifice to the Guru, who has blessed me with the Lord's Name.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਸੋ ਧੰਨੁ ਗੁਰੂ ਸਾਬਾਸਿ ਹੈ ਹਰਿ ਦੇਇ ਸਨੇਹਾ ॥",
+   "e": "Blessed, very blessed is the Guru, who brings the Lord's message.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਹਉ ਵੇਖਿ ਵੇਖਿ ਗੁਰੂ ਵਿਗਸਿਆ ਗੁਰ ਸਤਿਗੁਰ ਦੇਹਾ ॥੧੭॥",
+   "e": "I gaze upon the Guru, the Guru, the True Guru embodied, and I blossom forth in bliss.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਗੁਰ ਰਸਨਾ ਅੰਮ੍ਰਿਤੁ ਬੋਲਦੀ ਹਰਿ ਨਾਮਿ ਸੁਹਾਵੀ ॥",
+   "e": "The Guru's tongue recites Words of Ambrosial Nectar; He is adorned with the Lord's Name.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਜਿਨ ਸੁਣਿ ਸਿਖਾ ਗੁਰੁ ਮੰਨਿਆ ਤਿਨਾ ਭੁਖ ਸਭ ਜਾਵੀ ॥੧੮॥",
+   "e": "Those Sikhs who hear and obey the Guru - all their desires depart.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਹਰਿ ਕਾ ਮਾਰਗੁ ਆਖੀਐ ਕਹੁ ਕਿਤੁ ਬਿਧਿ ਜਾਈਐ ॥",
+   "e": "Some speak of the Lord's Path; tell me, how can I walk on it?",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਹਰਿ ਹਰਿ ਤੇਰਾ ਨਾਮੁ ਹੈ ਹਰਿ ਖਰਚੁ ਲੈ ਜਾਈਐ ॥੧੯॥",
+   "e": "O Lord, Har, Har, Your Name is my supplies; I will take it with me and set out.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਜਿਨ ਗੁਰਮੁਖਿ ਹਰਿ ਆਰਾਧਿਆ ਸੇ ਸਾਹ ਵਡ ਦਾਣੇ ॥",
+   "e": "Those Gurmukhs who worship and adore the Lord, are wealthy and very wise.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਹਉ ਸਤਿਗੁਰ ਕਉ ਸਦ ਵਾਰਿਆ ਗੁਰ ਬਚਨਿ ਸਮਾਣੇ ॥੨੦॥",
+   "e": "I am forever a sacrifice to the True Guru; I am absorbed in the Words of the Guru's Teachings.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਤੂ ਠਾਕੁਰੁ ਤੂ ਸਾਹਿਬੋ ਤੂਹੈ ਮੇਰਾ ਮੀਰਾ ॥",
+   "e": "You are the Master, my Lord and Master; You are my Ruler and King.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਤੁਧੁ ਭਾਵੈ ਤੇਰੀ ਬੰਦਗੀ ਤੂ ਗੁਣੀ ਗਹੀਰਾ ॥੨੧॥",
+   "e": "If it is pleasing to Your Will, then I worship and serve You; You are the treasure of virtue.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਆਪੇ ਹਰਿ ਇਕ ਰੰਗੁ ਹੈ ਆਪੇ ਬਹੁ ਰੰਗੀ ॥",
+   "e": "The Lord Himself is absolute; He is The One and Only; but He Himself is also manifested in many forms.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਜੋ ਤਿਸੁ ਭਾਵੈ ਨਾਨਕਾ ਸਾਈ ਗਲ ਚੰਗੀ ॥੨੨॥੨॥",
+   "e": "Whatever pleases Him, O Nanak, that alone is good.",
    "heading": false,
    "chosen": false
   }
