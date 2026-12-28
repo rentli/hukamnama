@@ -1,139 +1,79 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "kind": "Rahao",
  "gurmukhi": [
-  "ਨਾਨਕ ਜੇ ਵਿਚਿ ਰੁਪਾ ਹੋਇ ॥",
-  "ਖਰਾ ਖਰਾ ਆਖੈ ਸਭੁ ਕੋਇ ॥੧॥ ਰਹਾਉ ॥"
+  "ਤੁਮ ਘਰਿ ਆਵਹੁ ਮੇਰੇ ਮੀਤ ॥",
+  "ਤੁਮਰੇ ਦੋਖੀ ਹਰਿ ਆਪਿ ਨਿਵਾਰੇ ਅਪਦਾ ਭਈ ਬਿਤੀਤ ॥ ਰਹਾਉ ॥"
  ],
- "english": "O Nanak, if there is silver in it, then everyone proclaims, \"\"It is genuine, it is genuine.\"\"",
+ "english": "Come back to your home, O my friend. The Lord Himself has eliminated your enemies, and your misfortunes are past.",
  "raag": "Raag Dhanaasree",
- "writer": "Guru Nanak Dev Ji",
- "ang": 662,
+ "writer": "Guru Arjan Dev Ji",
+ "ang": 678,
  "checked": true,
  "full": [
   {
-   "g": "ਧਨਾਸਰੀ ਮਹਲਾ ੧ ॥",
-   "e": "Dhanaasaree, First Mehla:",
+   "g": "ਧਨਾਸਰੀ ਮਹਲਾ ੫ ॥",
+   "e": "Dhanaasaree, Fifth Mehla:",
    "heading": true,
    "chosen": false
   },
   {
-   "g": "ਕਾਇਆ ਕਾਗਦੁ ਮਨੁ ਪਰਵਾਣਾ ॥",
-   "e": "The body is the paper, and the mind is the inscription written upon it.",
+   "g": "ਜਿਨਿ ਤੁਮ ਭੇਜੇ ਤਿਨਹਿ ਬੁਲਾਏ ਸੁਖ ਸਹਜ ਸੇਤੀ ਘਰਿ ਆਉ ॥",
+   "e": "The One who sent you, has now recalled you; return to your home now in peace and pleasure.",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਸਿਰ ਕੇ ਲੇਖ ਨ ਪੜੈ ਇਆਣਾ ॥",
-   "e": "The ignorant fool does not read what is written on his forehead.",
+   "g": "ਅਨਦ ਮੰਗਲ ਗੁਨ ਗਾਉ ਸਹਜ ਧੁਨਿ ਨਿਹਚਲ ਰਾਜੁ ਕਮਾਉ ॥੧॥",
+   "e": "In bliss and ecstasy, sing His Glorious Praises; by this celestial tune, you shall acquire your everlasting kingdom.",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਦਰਗਹ ਘੜੀਅਹਿ ਤੀਨੇ ਲੇਖ ॥",
-   "e": "In the Court of the Lord, three inscriptions are recorded.",
-   "heading": false,
-   "chosen": false
-  },
-  {
-   "g": "ਖੋਟਾ ਕਾਮਿ ਨ ਆਵੈ ਵੇਖੁ ॥੧॥",
-   "e": "Behold, the counterfeit coin is worthless there.",
-   "heading": false,
-   "chosen": false
-  },
-  {
-   "g": "ਨਾਨਕ ਜੇ ਵਿਚਿ ਰੁਪਾ ਹੋਇ ॥",
-   "e": "O Nanak, if there is silver in it,",
+   "g": "ਤੁਮ ਘਰਿ ਆਵਹੁ ਮੇਰੇ ਮੀਤ ॥",
+   "e": "Come back to your home, O my friend.",
    "heading": false,
    "chosen": true
   },
   {
-   "g": "ਖਰਾ ਖਰਾ ਆਖੈ ਸਭੁ ਕੋਇ ॥੧॥ ਰਹਾਉ ॥",
-   "e": "then everyone proclaims, \"\"It is genuine, it is genuine.\"\"",
+   "g": "ਤੁਮਰੇ ਦੋਖੀ ਹਰਿ ਆਪਿ ਨਿਵਾਰੇ ਅਪਦਾ ਭਈ ਬਿਤੀਤ ॥ ਰਹਾਉ ॥",
+   "e": "The Lord Himself has eliminated your enemies, and your misfortunes are past.",
    "heading": false,
    "chosen": true
   },
   {
-   "g": "ਕਾਦੀ ਕੂੜੁ ਬੋਲਿ ਮਲੁ ਖਾਇ ॥",
-   "e": "The Qazi tells lies and eats filth;",
+   "g": "ਪ੍ਰਗਟ ਕੀਨੇ ਪ੍ਰਭ ਕਰਨੇਹਾਰੇ ਨਾਸਨ ਭਾਜਨ ਥਾਕੇ ॥",
+   "e": "God, the Creator Lord, has glorified you, and your running and rushing around has ended.",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਬ੍ਰਾਹਮਣੁ ਨਾਵੈ ਜੀਆ ਘਾਇ ॥",
-   "e": "the Brahmin kills and then takes cleansing baths.",
+   "g": "ਘਰਿ ਮੰਗਲ ਵਾਜਹਿ ਨਿਤ ਵਾਜੇ ਅਪੁਨੈ ਖਸਮਿ ਨਿਵਾਜੇ ॥੨॥",
+   "e": "In your home, there is rejoicing; the musical instruments continually play, and your Husband Lord has exalted you.",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਜੋਗੀ ਜੁਗਤਿ ਨ ਜਾਣੈ ਅੰਧੁ ॥",
-   "e": "The Yogi is blind, and does not know the Way.",
+   "g": "ਅਸਥਿਰ ਰਹਹੁ ਡੋਲਹੁ ਮਤ ਕਬਹੂ ਗੁਰ ਕੈ ਬਚਨਿ ਅਧਾਰਿ ॥",
+   "e": "Remain firm and steady, and do not ever waver; take the Guru's Word as your Support.",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਤੀਨੇ ਓਜਾੜੇ ਕਾ ਬੰਧੁ ॥੨॥",
-   "e": "The three of them devise their own destruction.",
+   "g": "ਜੈ ਜੈ ਕਾਰੁ ਸਗਲ ਭੂ ਮੰਡਲ ਮੁਖ ਊਜਲ ਦਰਬਾਰ ॥੩॥",
+   "e": "You shall be applauded and congratulated all over the world, and your face shall be radiant in the Court of the Lord.",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਸੋ ਜੋਗੀ ਜੋ ਜੁਗਤਿ ਪਛਾਣੈ ॥",
-   "e": "He alone is a Yogi, who understands the Way.",
+   "g": "ਜਿਨ ਕੇ ਜੀਅ ਤਿਨੈ ਹੀ ਫੇਰੇ ਆਪੇ ਭਇਆ ਸਹਾਈ ॥",
+   "e": "All beings belong to Him; He Himself transforms them, and He Himself becomes their help and support.",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਗੁਰ ਪਰਸਾਦੀ ਏਕੋ ਜਾਣੈ ॥",
-   "e": "By Guru's Grace, he knows the One Lord.",
-   "heading": false,
-   "chosen": false
-  },
-  {
-   "g": "ਕਾਜੀ ਸੋ ਜੋ ਉਲਟੀ ਕਰੈ ॥",
-   "e": "He alone is a Qazi, who turns away from the world,",
-   "heading": false,
-   "chosen": false
-  },
-  {
-   "g": "ਗੁਰ ਪਰਸਾਦੀ ਜੀਵਤੁ ਮਰੈ ॥",
-   "e": "and who, by Guru's Grace, remains dead while yet alive.",
-   "heading": false,
-   "chosen": false
-  },
-  {
-   "g": "ਸੋ ਬ੍ਰਾਹਮਣੁ ਜੋ ਬ੍ਰਹਮੁ ਬੀਚਾਰੈ ॥",
-   "e": "He alone is a Brahmin, who contemplates God.",
-   "heading": false,
-   "chosen": false
-  },
-  {
-   "g": "ਆਪਿ ਤਰੈ ਸਗਲੇ ਕੁਲ ਤਾਰੈ ॥੩॥",
-   "e": "He saves himself, and saves all his generations as well.",
-   "heading": false,
-   "chosen": false
-  },
-  {
-   "g": "ਦਾਨਸਬੰਦੁ ਸੋਈ ਦਿਲਿ ਧੋਵੈ ॥",
-   "e": "One who cleanses his own mind is wise.",
-   "heading": false,
-   "chosen": false
-  },
-  {
-   "g": "ਮੁਸਲਮਾਣੁ ਸੋਈ ਮਲੁ ਖੋਵੈ ॥",
-   "e": "One who cleanses himself of impurity is a Muslim.",
-   "heading": false,
-   "chosen": false
-  },
-  {
-   "g": "ਪੜਿਆ ਬੂਝੈ ਸੋ ਪਰਵਾਣੁ ॥",
-   "e": "One who reads and understands is acceptable.",
-   "heading": false,
-   "chosen": false
-  },
-  {
-   "g": "ਜਿਸੁ ਸਿਰਿ ਦਰਗਹ ਕਾ ਨੀਸਾਣੁ ॥੪॥੫॥੭॥",
-   "e": "Upon his forehead is the Insignia of the Court of the Lord.",
+   "g": "ਅਚਰਜੁ ਕੀਆ ਕਰਨੈਹਾਰੈ ਨਾਨਕ ਸਚੁ ਵਡਿਆਈ ॥੪॥੪॥੨੮॥",
+   "e": "The Creator Lord has worked a wondrous miracle; O Nanak, His glorious greatness is true.",
    "heading": false,
    "chosen": false
   }
