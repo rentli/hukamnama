@@ -1,5 +1,62 @@
 [
  {
+  "date": "2026-12-29",
+  "kind": "Rahao",
+  "gurmukhi": [
+   "ਮੇਰਾ ਲਾਗੋ ਰਾਮ ਸਿਉ ਹੇਤੁ ॥",
+   "ਸਤਿਗੁਰੁ ਮੇਰਾ ਸਦਾ ਸਹਾਈ ਜਿਨਿ ਦੁਖ ਕਾ ਕਾਟਿਆ ਕੇਤੁ ॥੧॥ ਰਹਾਉ ॥"
+  ],
+  "english": "I have fallen in love with the Lord. My True Guru is always my help and support; He has torn down the banner of pain.",
+  "raag": "Raag Dhanaasree",
+  "writer": "Guru Arjan Dev Ji",
+  "ang": 675,
+  "checked": true,
+  "full": [
+   {
+    "g": "ਧਨਾਸਰੀ ਮਹਲਾ ੫ ॥",
+    "e": "Dhanaasaree, Fifth Mehla:",
+    "heading": true,
+    "chosen": false
+   },
+   {
+    "g": "ਮੇਰਾ ਲਾਗੋ ਰਾਮ ਸਿਉ ਹੇਤੁ ॥",
+    "e": "I have fallen in love with the Lord.",
+    "heading": false,
+    "chosen": true
+   },
+   {
+    "g": "ਸਤਿਗੁਰੁ ਮੇਰਾ ਸਦਾ ਸਹਾਈ ਜਿਨਿ ਦੁਖ ਕਾ ਕਾਟਿਆ ਕੇਤੁ ॥੧॥ ਰਹਾਉ ॥",
+    "e": "My True Guru is always my help and support; He has torn down the banner of pain.",
+    "heading": false,
+    "chosen": true
+   },
+   {
+    "g": "ਹਾਥ ਦੇਇ ਰਾਖਿਓ ਅਪੁਨਾ ਕਰਿ ਬਿਰਥਾ ਸਗਲ ਮਿਟਾਈ ॥",
+    "e": "Giving me His hand, He has protected me as His own, and removed all my troubles.",
+    "heading": false,
+    "chosen": false
+   },
+   {
+    "g": "ਨਿੰਦਕ ਕੇ ਮੁਖ ਕਾਲੇ ਕੀਨੇ ਜਨ ਕਾ ਆਪਿ ਸਹਾਈ ॥੧॥",
+    "e": "He has blackened the faces of the slanderers, and He Himself has become the help and support of His humble servant.",
+    "heading": false,
+    "chosen": false
+   },
+   {
+    "g": "ਸਾਚਾ ਸਾਹਿਬੁ ਹੋਆ ਰਖਵਾਲਾ ਰਾਖਿ ਲੀਏ ਕੰਠਿ ਲਾਇ ॥",
+    "e": "The True Lord and Master has become my Saviour; hugging me close in His embrace, He has saved me.",
+    "heading": false,
+    "chosen": false
+   },
+   {
+    "g": "ਨਿਰਭਉ ਭਏ ਸਦਾ ਸੁਖ ਮਾਣੇ ਨਾਨਕ ਹਰਿ ਗੁਣ ਗਾਇ ॥੨॥੧੭॥",
+    "e": "Nanak has become fearless, and he enjoys eternal peace, singing the Glorious Praises of the Lord.",
+    "heading": false,
+    "chosen": false
+   }
+  ]
+ },
+ {
   "date": "2026-12-28",
   "kind": "Rahao",
   "gurmukhi": [

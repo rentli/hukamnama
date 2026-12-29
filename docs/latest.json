@@ -1,14 +1,14 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "kind": "Rahao",
  "gurmukhi": [
-  "ਤੁਮ ਘਰਿ ਆਵਹੁ ਮੇਰੇ ਮੀਤ ॥",
-  "ਤੁਮਰੇ ਦੋਖੀ ਹਰਿ ਆਪਿ ਨਿਵਾਰੇ ਅਪਦਾ ਭਈ ਬਿਤੀਤ ॥ ਰਹਾਉ ॥"
+  "ਮੇਰਾ ਲਾਗੋ ਰਾਮ ਸਿਉ ਹੇਤੁ ॥",
+  "ਸਤਿਗੁਰੁ ਮੇਰਾ ਸਦਾ ਸਹਾਈ ਜਿਨਿ ਦੁਖ ਕਾ ਕਾਟਿਆ ਕੇਤੁ ॥੧॥ ਰਹਾਉ ॥"
  ],
- "english": "Come back to your home, O my friend. The Lord Himself has eliminated your enemies, and your misfortunes are past.",
+ "english": "I have fallen in love with the Lord. My True Guru is always my help and support; He has torn down the banner of pain.",
  "raag": "Raag Dhanaasree",
  "writer": "Guru Arjan Dev Ji",
- "ang": 678,
+ "ang": 675,
  "checked": true,
  "full": [
   {
@@ -18,62 +18,38 @@
    "chosen": false
   },
   {
-   "g": "ਜਿਨਿ ਤੁਮ ਭੇਜੇ ਤਿਨਹਿ ਬੁਲਾਏ ਸੁਖ ਸਹਜ ਸੇਤੀ ਘਰਿ ਆਉ ॥",
-   "e": "The One who sent you, has now recalled you; return to your home now in peace and pleasure.",
-   "heading": false,
-   "chosen": false
-  },
-  {
-   "g": "ਅਨਦ ਮੰਗਲ ਗੁਨ ਗਾਉ ਸਹਜ ਧੁਨਿ ਨਿਹਚਲ ਰਾਜੁ ਕਮਾਉ ॥੧॥",
-   "e": "In bliss and ecstasy, sing His Glorious Praises; by this celestial tune, you shall acquire your everlasting kingdom.",
-   "heading": false,
-   "chosen": false
-  },
-  {
-   "g": "ਤੁਮ ਘਰਿ ਆਵਹੁ ਮੇਰੇ ਮੀਤ ॥",
-   "e": "Come back to your home, O my friend.",
+   "g": "ਮੇਰਾ ਲਾਗੋ ਰਾਮ ਸਿਉ ਹੇਤੁ ॥",
+   "e": "I have fallen in love with the Lord.",
    "heading": false,
    "chosen": true
   },
   {
-   "g": "ਤੁਮਰੇ ਦੋਖੀ ਹਰਿ ਆਪਿ ਨਿਵਾਰੇ ਅਪਦਾ ਭਈ ਬਿਤੀਤ ॥ ਰਹਾਉ ॥",
-   "e": "The Lord Himself has eliminated your enemies, and your misfortunes are past.",
+   "g": "ਸਤਿਗੁਰੁ ਮੇਰਾ ਸਦਾ ਸਹਾਈ ਜਿਨਿ ਦੁਖ ਕਾ ਕਾਟਿਆ ਕੇਤੁ ॥੧॥ ਰਹਾਉ ॥",
+   "e": "My True Guru is always my help and support; He has torn down the banner of pain.",
    "heading": false,
    "chosen": true
   },
   {
-   "g": "ਪ੍ਰਗਟ ਕੀਨੇ ਪ੍ਰਭ ਕਰਨੇਹਾਰੇ ਨਾਸਨ ਭਾਜਨ ਥਾਕੇ ॥",
-   "e": "God, the Creator Lord, has glorified you, and your running and rushing around has ended.",
+   "g": "ਹਾਥ ਦੇਇ ਰਾਖਿਓ ਅਪੁਨਾ ਕਰਿ ਬਿਰਥਾ ਸਗਲ ਮਿਟਾਈ ॥",
+   "e": "Giving me His hand, He has protected me as His own, and removed all my troubles.",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਘਰਿ ਮੰਗਲ ਵਾਜਹਿ ਨਿਤ ਵਾਜੇ ਅਪੁਨੈ ਖਸਮਿ ਨਿਵਾਜੇ ॥੨॥",
-   "e": "In your home, there is rejoicing; the musical instruments continually play, and your Husband Lord has exalted you.",
+   "g": "ਨਿੰਦਕ ਕੇ ਮੁਖ ਕਾਲੇ ਕੀਨੇ ਜਨ ਕਾ ਆਪਿ ਸਹਾਈ ॥੧॥",
+   "e": "He has blackened the faces of the slanderers, and He Himself has become the help and support of His humble servant.",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਅਸਥਿਰ ਰਹਹੁ ਡੋਲਹੁ ਮਤ ਕਬਹੂ ਗੁਰ ਕੈ ਬਚਨਿ ਅਧਾਰਿ ॥",
-   "e": "Remain firm and steady, and do not ever waver; take the Guru's Word as your Support.",
+   "g": "ਸਾਚਾ ਸਾਹਿਬੁ ਹੋਆ ਰਖਵਾਲਾ ਰਾਖਿ ਲੀਏ ਕੰਠਿ ਲਾਇ ॥",
+   "e": "The True Lord and Master has become my Saviour; hugging me close in His embrace, He has saved me.",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਜੈ ਜੈ ਕਾਰੁ ਸਗਲ ਭੂ ਮੰਡਲ ਮੁਖ ਊਜਲ ਦਰਬਾਰ ॥੩॥",
-   "e": "You shall be applauded and congratulated all over the world, and your face shall be radiant in the Court of the Lord.",
-   "heading": false,
-   "chosen": false
-  },
-  {
-   "g": "ਜਿਨ ਕੇ ਜੀਅ ਤਿਨੈ ਹੀ ਫੇਰੇ ਆਪੇ ਭਇਆ ਸਹਾਈ ॥",
-   "e": "All beings belong to Him; He Himself transforms them, and He Himself becomes their help and support.",
-   "heading": false,
-   "chosen": false
-  },
-  {
-   "g": "ਅਚਰਜੁ ਕੀਆ ਕਰਨੈਹਾਰੈ ਨਾਨਕ ਸਚੁ ਵਡਿਆਈ ॥੪॥੪॥੨੮॥",
-   "e": "The Creator Lord has worked a wondrous miracle; O Nanak, His glorious greatness is true.",
+   "g": "ਨਿਰਭਉ ਭਏ ਸਦਾ ਸੁਖ ਮਾਣੇ ਨਾਨਕ ਹਰਿ ਗੁਣ ਗਾਇ ॥੨॥੧੭॥",
+   "e": "Nanak has become fearless, and he enjoys eternal peace, singing the Glorious Praises of the Lord.",
    "heading": false,
    "chosen": false
   }
