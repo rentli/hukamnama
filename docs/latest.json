@@ -1,55 +1,85 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "kind": "Rahao",
  "gurmukhi": [
-  "ਮੇਰਾ ਲਾਗੋ ਰਾਮ ਸਿਉ ਹੇਤੁ ॥",
-  "ਸਤਿਗੁਰੁ ਮੇਰਾ ਸਦਾ ਸਹਾਈ ਜਿਨਿ ਦੁਖ ਕਾ ਕਾਟਿਆ ਕੇਤੁ ॥੧॥ ਰਹਾਉ ॥"
+  "ਮੇਰੇ ਮਨ ਭਜੁ ਰਾਮ ਨਾਮੁ ਸਭਿ ਅਰਥਾ ॥",
+  "ਗੁਰਿ ਪੂਰੈ ਹਰਿ ਨਾਮੁ ਦ੍ਰਿੜਾਇਆ ਬਿਨੁ ਨਾਵੈ ਜੀਵਨੁ ਬਿਰਥਾ ॥ ਰਹਾਉ ॥"
  ],
- "english": "I have fallen in love with the Lord. My True Guru is always my help and support; He has torn down the banner of pain.",
- "raag": "Raag Dhanaasree",
- "writer": "Guru Arjan Dev Ji",
- "ang": 675,
+ "english": "O my mind, vibrate the Lord's Name, and all your affairs shall be resolved. The Perfect Guru has implanted the Lord's Name within me; without the Name, life is useless.",
+ "raag": "Raag Jaithsree",
+ "writer": "Guru Raam Daas Ji",
+ "ang": 696,
  "checked": true,
  "full": [
   {
-   "g": "ਧਨਾਸਰੀ ਮਹਲਾ ੫ ॥",
-   "e": "Dhanaasaree, Fifth Mehla:",
+   "g": "ਜੈਤਸਰੀ ਮਹਲਾ ੪ ਘਰੁ ੧ ਚਉਪਦੇ",
+   "e": "Jaitsree, Fourth Mehla, First House, Chau-Padhay:",
    "heading": true,
    "chosen": false
   },
   {
-   "g": "ਮੇਰਾ ਲਾਗੋ ਰਾਮ ਸਿਉ ਹੇਤੁ ॥",
-   "e": "I have fallen in love with the Lord.",
+   "g": "ੴ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ॥",
+   "e": "One Universal Creator God. By The Grace Of The True Guru:",
+   "heading": true,
+   "chosen": false
+  },
+  {
+   "g": "ਮੇਰੈ ਹੀਅਰੈ ਰਤਨੁ ਨਾਮੁ ਹਰਿ ਬਸਿਆ ਗੁਰਿ ਹਾਥੁ ਧਰਿਓ ਮੇਰੈ ਮਾਥਾ ॥",
+   "e": "The Jewel of the Lord's Name abides within my heart; the Guru has placed His hand on my forehead.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਜਨਮ ਜਨਮ ਕੇ ਕਿਲਬਿਖ ਦੁਖ ਉਤਰੇ ਗੁਰਿ ਨਾਮੁ ਦੀਓ ਰਿਨੁ ਲਾਥਾ ॥੧॥",
+   "e": "The sins and pains of countless incarnations have been cast out. The Guru has blessed me with the Naam, the Name of the Lord, and my debt has been paid off.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਮੇਰੇ ਮਨ ਭਜੁ ਰਾਮ ਨਾਮੁ ਸਭਿ ਅਰਥਾ ॥",
+   "e": "O my mind, vibrate the Lord's Name, and all your affairs shall be resolved.",
    "heading": false,
    "chosen": true
   },
   {
-   "g": "ਸਤਿਗੁਰੁ ਮੇਰਾ ਸਦਾ ਸਹਾਈ ਜਿਨਿ ਦੁਖ ਕਾ ਕਾਟਿਆ ਕੇਤੁ ॥੧॥ ਰਹਾਉ ॥",
-   "e": "My True Guru is always my help and support; He has torn down the banner of pain.",
+   "g": "ਗੁਰਿ ਪੂਰੈ ਹਰਿ ਨਾਮੁ ਦ੍ਰਿੜਾਇਆ ਬਿਨੁ ਨਾਵੈ ਜੀਵਨੁ ਬਿਰਥਾ ॥ ਰਹਾਉ ॥",
+   "e": "The Perfect Guru has implanted the Lord's Name within me; without the Name, life is useless.",
    "heading": false,
    "chosen": true
   },
   {
-   "g": "ਹਾਥ ਦੇਇ ਰਾਖਿਓ ਅਪੁਨਾ ਕਰਿ ਬਿਰਥਾ ਸਗਲ ਮਿਟਾਈ ॥",
-   "e": "Giving me His hand, He has protected me as His own, and removed all my troubles.",
+   "g": "ਬਿਨੁ ਗੁਰ ਮੂੜ ਭਏ ਹੈ ਮਨਮੁਖ ਤੇ ਮੋਹ ਮਾਇਆ ਨਿਤ ਫਾਥਾ ॥",
+   "e": "Without the Guru, the self-willed manmukhs are foolish and ignorant; they are forever entangled in emotional attachment to Maya.",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਨਿੰਦਕ ਕੇ ਮੁਖ ਕਾਲੇ ਕੀਨੇ ਜਨ ਕਾ ਆਪਿ ਸਹਾਈ ॥੧॥",
-   "e": "He has blackened the faces of the slanderers, and He Himself has become the help and support of His humble servant.",
+   "g": "ਤਿਨ ਸਾਧੂ ਚਰਣ ਨ ਸੇਵੇ ਕਬਹੂ ਤਿਨ ਸਭੁ ਜਨਮੁ ਅਕਾਥਾ ॥੨॥",
+   "e": "They never serve the feet of the Holy; their lives are totally useless.",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਸਾਚਾ ਸਾਹਿਬੁ ਹੋਆ ਰਖਵਾਲਾ ਰਾਖਿ ਲੀਏ ਕੰਠਿ ਲਾਇ ॥",
-   "e": "The True Lord and Master has become my Saviour; hugging me close in His embrace, He has saved me.",
+   "g": "ਜਿਨ ਸਾਧੂ ਚਰਣ ਸਾਧ ਪਗ ਸੇਵੇ ਤਿਨ ਸਫਲਿਓ ਜਨਮੁ ਸਨਾਥਾ ॥",
+   "e": "Those who serve at the feet of the Holy, the feet of the Holy, their lives are made fruitful, and they belong to the Lord.",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਨਿਰਭਉ ਭਏ ਸਦਾ ਸੁਖ ਮਾਣੇ ਨਾਨਕ ਹਰਿ ਗੁਣ ਗਾਇ ॥੨॥੧੭॥",
-   "e": "Nanak has become fearless, and he enjoys eternal peace, singing the Glorious Praises of the Lord.",
+   "g": "ਮੋ ਕਉ ਕੀਜੈ ਦਾਸੁ ਦਾਸ ਦਾਸਨ ਕੋ ਹਰਿ ਦਇਆ ਧਾਰਿ ਜਗੰਨਾਥਾ ॥੩॥",
+   "e": "Make me the slave of the slave of the slaves of the Lord; bless me with Your Mercy, O Lord of the Universe.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਹਮ ਅੰਧੁਲੇ ਗਿਆਨਹੀਨ ਅਗਿਆਨੀ ਕਿਉ ਚਾਲਹ ਮਾਰਗਿ ਪੰਥਾ ॥",
+   "e": "I am blind, ignorant and totally without wisdom; how can I walk on the Path?",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਹਮ ਅੰਧੁਲੇ ਕਉ ਗੁਰ ਅੰਚਲੁ ਦੀਜੈ ਜਨ ਨਾਨਕ ਚਲਹ ਮਿਲੰਥਾ ॥੪॥੧॥",
+   "e": "I am blind - O Guru, please let me grasp the hem of Your robe, so that servant Nanak may walk in harmony with You.",
    "heading": false,
    "chosen": false
   }
