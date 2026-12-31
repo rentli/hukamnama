@@ -1,5 +1,134 @@
 [
  {
+  "date": "2026-12-31",
+  "kind": "Rahao",
+  "gurmukhi": [
+   "ਬਹੁਤਾ ਬੋਲਣੁ ਝਖਣੁ ਹੋਇ ॥",
+   "ਵਿਣੁ ਬੋਲੇ ਜਾਣੈ ਸਭੁ ਸੋਇ ॥੧॥ ਰਹਾਉ ॥"
+  ],
+  "english": "To speak too much and babble is useless. Even without our speaking, He knows everything.",
+  "raag": "Raag Dhanaasree",
+  "writer": "Guru Nanak Dev Ji",
+  "ang": 661,
+  "checked": true,
+  "full": [
+   {
+    "g": "ਧਨਾਸਰੀ ਮਹਲਾ ੧ ॥",
+    "e": "Dhanaasaree, First Mehla:",
+    "heading": true,
+    "chosen": false
+   },
+   {
+    "g": "ਜੀਉ ਤਪਤੁ ਹੈ ਬਾਰੋ ਬਾਰ ॥",
+    "e": "My soul burns, over and over again.",
+    "heading": false,
+    "chosen": false
+   },
+   {
+    "g": "ਤਪਿ ਤਪਿ ਖਪੈ ਬਹੁਤੁ ਬੇਕਾਰ ॥",
+    "e": "Burning and burning, it is ruined, and it falls into evil.",
+    "heading": false,
+    "chosen": false
+   },
+   {
+    "g": "ਜੈ ਤਨਿ ਬਾਣੀ ਵਿਸਰਿ ਜਾਇ ॥",
+    "e": "That body, which forgets the Word of the Guru's Bani,",
+    "heading": false,
+    "chosen": false
+   },
+   {
+    "g": "ਜਿਉ ਪਕਾ ਰੋਗੀ ਵਿਲਲਾਇ ॥੧॥",
+    "e": "cries out in pain, like a chronic patient.",
+    "heading": false,
+    "chosen": false
+   },
+   {
+    "g": "ਬਹੁਤਾ ਬੋਲਣੁ ਝਖਣੁ ਹੋਇ ॥",
+    "e": "To speak too much and babble is useless.",
+    "heading": false,
+    "chosen": true
+   },
+   {
+    "g": "ਵਿਣੁ ਬੋਲੇ ਜਾਣੈ ਸਭੁ ਸੋਇ ॥੧॥ ਰਹਾਉ ॥",
+    "e": "Even without our speaking, He knows everything.",
+    "heading": false,
+    "chosen": true
+   },
+   {
+    "g": "ਜਿਨਿ ਕਨ ਕੀਤੇ ਅਖੀ ਨਾਕੁ ॥",
+    "e": "He created our ears, eyes and nose.",
+    "heading": false,
+    "chosen": false
+   },
+   {
+    "g": "ਜਿਨਿ ਜਿਹਵਾ ਦਿਤੀ ਬੋਲੇ ਤਾਤੁ ॥",
+    "e": "He gave us our tongue to speak so fluently.",
+    "heading": false,
+    "chosen": false
+   },
+   {
+    "g": "ਜਿਨਿ ਮਨੁ ਰਾਖਿਆ ਅਗਨੀ ਪਾਇ ॥",
+    "e": "He preserved the mind in the fire of the womb;",
+    "heading": false,
+    "chosen": false
+   },
+   {
+    "g": "ਵਾਜੈ ਪਵਣੁ ਆਖੈ ਸਭ ਜਾਇ ॥੨॥",
+    "e": "at His Command, the wind blows everywhere.",
+    "heading": false,
+    "chosen": false
+   },
+   {
+    "g": "ਜੇਤਾ ਮੋਹੁ ਪਰੀਤਿ ਸੁਆਦ ॥",
+    "e": "These worldly attachments, loves and pleasurable tastes,",
+    "heading": false,
+    "chosen": false
+   },
+   {
+    "g": "ਸਭਾ ਕਾਲਖ ਦਾਗਾ ਦਾਗ ॥",
+    "e": "all are just black stains.",
+    "heading": false,
+    "chosen": false
+   },
+   {
+    "g": "ਦਾਗ ਦੋਸ ਮੁਹਿ ਚਲਿਆ ਲਾਇ ॥",
+    "e": "One who departs, with these black stains of sin on his face",
+    "heading": false,
+    "chosen": false
+   },
+   {
+    "g": "ਦਰਗਹ ਬੈਸਣ ਨਾਹੀ ਜਾਇ ॥੩॥",
+    "e": "shall find no place to sit in the Court of the Lord.",
+    "heading": false,
+    "chosen": false
+   },
+   {
+    "g": "ਕਰਮਿ ਮਿਲੈ ਆਖਣੁ ਤੇਰਾ ਨਾਉ ॥",
+    "e": "By Your Grace, we chant Your Name.",
+    "heading": false,
+    "chosen": false
+   },
+   {
+    "g": "ਜਿਤੁ ਲਗਿ ਤਰਣਾ ਹੋਰੁ ਨਹੀ ਥਾਉ ॥",
+    "e": "Becoming attached to it, one is saved; there is no other way.",
+    "heading": false,
+    "chosen": false
+   },
+   {
+    "g": "ਜੇ ਕੋ ਡੂਬੈ ਫਿਰਿ ਹੋਵੈ ਸਾਰ ॥",
+    "e": "Even if one is drowning, still, he may be saved.",
+    "heading": false,
+    "chosen": false
+   },
+   {
+    "g": "ਨਾਨਕ ਸਾਚਾ ਸਰਬ ਦਾਤਾਰ ॥੪॥੩॥੫॥",
+    "e": "O Nanak, the True Lord is the Giver of all.",
+    "heading": false,
+    "chosen": false
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "kind": "Rahao",
   "gurmukhi": [
@@ -886,19 +1015,6 @@
   "raag": "Raag Dhanaasree",
   "writer": "Guru Raam Daas Ji",
   "ang": 666,
-  "checked": true
- },
- {
-  "date": "2026-12-17",
-  "kind": "Opening lines",
-  "gurmukhi": [
-   "ਇਆਨੜੀਏ ਮਾਨੜਾ ਕਾਇ ਕਰੇਹਿ ॥",
-   "ਆਪਨੜੈ ਘਰਿ ਹਰਿ ਰੰਗੋ ਕੀ ਨ ਮਾਣੇਹਿ ॥"
-  ],
-  "english": "O foolish and ignorant soul-bride, why are you so proud? Within the home of your own self, why do you not enjoy the Love of your Lord?",
-  "raag": "Raag Tilang",
-  "writer": "Guru Nanak Dev Ji",
-  "ang": 722,
   "checked": true
  }
 ]
