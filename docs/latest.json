@@ -1,127 +1,85 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "kind": "Rahao",
  "gurmukhi": [
-  "ਬਹੁਤਾ ਬੋਲਣੁ ਝਖਣੁ ਹੋਇ ॥",
-  "ਵਿਣੁ ਬੋਲੇ ਜਾਣੈ ਸਭੁ ਸੋਇ ॥੧॥ ਰਹਾਉ ॥"
+  "ਮੇਰੇ ਮਨ ਭਜੁ ਰਾਮ ਨਾਮੁ ਸਭਿ ਅਰਥਾ ॥",
+  "ਗੁਰਿ ਪੂਰੈ ਹਰਿ ਨਾਮੁ ਦ੍ਰਿੜਾਇਆ ਬਿਨੁ ਨਾਵੈ ਜੀਵਨੁ ਬਿਰਥਾ ॥ ਰਹਾਉ ॥"
  ],
- "english": "To speak too much and babble is useless. Even without our speaking, He knows everything.",
- "raag": "Raag Dhanaasree",
- "writer": "Guru Nanak Dev Ji",
- "ang": 661,
+ "english": "O my mind, vibrate the Lord's Name, and all your affairs shall be resolved. The Perfect Guru has implanted the Lord's Name within me; without the Name, life is useless.",
+ "raag": "Raag Jaithsree",
+ "writer": "Guru Raam Daas Ji",
+ "ang": 696,
  "checked": true,
  "full": [
   {
-   "g": "ਧਨਾਸਰੀ ਮਹਲਾ ੧ ॥",
-   "e": "Dhanaasaree, First Mehla:",
+   "g": "ਜੈਤਸਰੀ ਮਹਲਾ ੪ ਘਰੁ ੧ ਚਉਪਦੇ",
+   "e": "Jaitsree, Fourth Mehla, First House, Chau-Padhay:",
    "heading": true,
    "chosen": false
   },
   {
-   "g": "ਜੀਉ ਤਪਤੁ ਹੈ ਬਾਰੋ ਬਾਰ ॥",
-   "e": "My soul burns, over and over again.",
+   "g": "ੴ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ॥",
+   "e": "One Universal Creator God. By The Grace Of The True Guru:",
+   "heading": true,
+   "chosen": false
+  },
+  {
+   "g": "ਮੇਰੈ ਹੀਅਰੈ ਰਤਨੁ ਨਾਮੁ ਹਰਿ ਬਸਿਆ ਗੁਰਿ ਹਾਥੁ ਧਰਿਓ ਮੇਰੈ ਮਾਥਾ ॥",
+   "e": "The Jewel of the Lord's Name abides within my heart; the Guru has placed His hand on my forehead.",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਤਪਿ ਤਪਿ ਖਪੈ ਬਹੁਤੁ ਬੇਕਾਰ ॥",
-   "e": "Burning and burning, it is ruined, and it falls into evil.",
+   "g": "ਜਨਮ ਜਨਮ ਕੇ ਕਿਲਬਿਖ ਦੁਖ ਉਤਰੇ ਗੁਰਿ ਨਾਮੁ ਦੀਓ ਰਿਨੁ ਲਾਥਾ ॥੧॥",
+   "e": "The sins and pains of countless incarnations have been cast out. The Guru has blessed me with the Naam, the Name of the Lord, and my debt has been paid off.",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਜੈ ਤਨਿ ਬਾਣੀ ਵਿਸਰਿ ਜਾਇ ॥",
-   "e": "That body, which forgets the Word of the Guru's Bani,",
-   "heading": false,
-   "chosen": false
-  },
-  {
-   "g": "ਜਿਉ ਪਕਾ ਰੋਗੀ ਵਿਲਲਾਇ ॥੧॥",
-   "e": "cries out in pain, like a chronic patient.",
-   "heading": false,
-   "chosen": false
-  },
-  {
-   "g": "ਬਹੁਤਾ ਬੋਲਣੁ ਝਖਣੁ ਹੋਇ ॥",
-   "e": "To speak too much and babble is useless.",
+   "g": "ਮੇਰੇ ਮਨ ਭਜੁ ਰਾਮ ਨਾਮੁ ਸਭਿ ਅਰਥਾ ॥",
+   "e": "O my mind, vibrate the Lord's Name, and all your affairs shall be resolved.",
    "heading": false,
    "chosen": true
   },
   {
-   "g": "ਵਿਣੁ ਬੋਲੇ ਜਾਣੈ ਸਭੁ ਸੋਇ ॥੧॥ ਰਹਾਉ ॥",
-   "e": "Even without our speaking, He knows everything.",
+   "g": "ਗੁਰਿ ਪੂਰੈ ਹਰਿ ਨਾਮੁ ਦ੍ਰਿੜਾਇਆ ਬਿਨੁ ਨਾਵੈ ਜੀਵਨੁ ਬਿਰਥਾ ॥ ਰਹਾਉ ॥",
+   "e": "The Perfect Guru has implanted the Lord's Name within me; without the Name, life is useless.",
    "heading": false,
    "chosen": true
   },
   {
-   "g": "ਜਿਨਿ ਕਨ ਕੀਤੇ ਅਖੀ ਨਾਕੁ ॥",
-   "e": "He created our ears, eyes and nose.",
+   "g": "ਬਿਨੁ ਗੁਰ ਮੂੜ ਭਏ ਹੈ ਮਨਮੁਖ ਤੇ ਮੋਹ ਮਾਇਆ ਨਿਤ ਫਾਥਾ ॥",
+   "e": "Without the Guru, the self-willed manmukhs are foolish and ignorant; they are forever entangled in emotional attachment to Maya.",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਜਿਨਿ ਜਿਹਵਾ ਦਿਤੀ ਬੋਲੇ ਤਾਤੁ ॥",
-   "e": "He gave us our tongue to speak so fluently.",
+   "g": "ਤਿਨ ਸਾਧੂ ਚਰਣ ਨ ਸੇਵੇ ਕਬਹੂ ਤਿਨ ਸਭੁ ਜਨਮੁ ਅਕਾਥਾ ॥੨॥",
+   "e": "They never serve the feet of the Holy; their lives are totally useless.",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਜਿਨਿ ਮਨੁ ਰਾਖਿਆ ਅਗਨੀ ਪਾਇ ॥",
-   "e": "He preserved the mind in the fire of the womb;",
+   "g": "ਜਿਨ ਸਾਧੂ ਚਰਣ ਸਾਧ ਪਗ ਸੇਵੇ ਤਿਨ ਸਫਲਿਓ ਜਨਮੁ ਸਨਾਥਾ ॥",
+   "e": "Those who serve at the feet of the Holy, the feet of the Holy, their lives are made fruitful, and they belong to the Lord.",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਵਾਜੈ ਪਵਣੁ ਆਖੈ ਸਭ ਜਾਇ ॥੨॥",
-   "e": "at His Command, the wind blows everywhere.",
+   "g": "ਮੋ ਕਉ ਕੀਜੈ ਦਾਸੁ ਦਾਸ ਦਾਸਨ ਕੋ ਹਰਿ ਦਇਆ ਧਾਰਿ ਜਗੰਨਾਥਾ ॥੩॥",
+   "e": "Make me the slave of the slave of the slaves of the Lord; bless me with Your Mercy, O Lord of the Universe.",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਜੇਤਾ ਮੋਹੁ ਪਰੀਤਿ ਸੁਆਦ ॥",
-   "e": "These worldly attachments, loves and pleasurable tastes,",
+   "g": "ਹਮ ਅੰਧੁਲੇ ਗਿਆਨਹੀਨ ਅਗਿਆਨੀ ਕਿਉ ਚਾਲਹ ਮਾਰਗਿ ਪੰਥਾ ॥",
+   "e": "I am blind, ignorant and totally without wisdom; how can I walk on the Path?",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਸਭਾ ਕਾਲਖ ਦਾਗਾ ਦਾਗ ॥",
-   "e": "all are just black stains.",
-   "heading": false,
-   "chosen": false
-  },
-  {
-   "g": "ਦਾਗ ਦੋਸ ਮੁਹਿ ਚਲਿਆ ਲਾਇ ॥",
-   "e": "One who departs, with these black stains of sin on his face",
-   "heading": false,
-   "chosen": false
-  },
-  {
-   "g": "ਦਰਗਹ ਬੈਸਣ ਨਾਹੀ ਜਾਇ ॥੩॥",
-   "e": "shall find no place to sit in the Court of the Lord.",
-   "heading": false,
-   "chosen": false
-  },
-  {
-   "g": "ਕਰਮਿ ਮਿਲੈ ਆਖਣੁ ਤੇਰਾ ਨਾਉ ॥",
-   "e": "By Your Grace, we chant Your Name.",
-   "heading": false,
-   "chosen": false
-  },
-  {
-   "g": "ਜਿਤੁ ਲਗਿ ਤਰਣਾ ਹੋਰੁ ਨਹੀ ਥਾਉ ॥",
-   "e": "Becoming attached to it, one is saved; there is no other way.",
-   "heading": false,
-   "chosen": false
-  },
-  {
-   "g": "ਜੇ ਕੋ ਡੂਬੈ ਫਿਰਿ ਹੋਵੈ ਸਾਰ ॥",
-   "e": "Even if one is drowning, still, he may be saved.",
-   "heading": false,
-   "chosen": false
-  },
-  {
-   "g": "ਨਾਨਕ ਸਾਚਾ ਸਰਬ ਦਾਤਾਰ ॥੪॥੩॥੫॥",
-   "e": "O Nanak, the True Lord is the Giver of all.",
+   "g": "ਹਮ ਅੰਧੁਲੇ ਕਉ ਗੁਰ ਅੰਚਲੁ ਦੀਜੈ ਜਨ ਨਾਨਕ ਚਲਹ ਮਿਲੰਥਾ ॥੪॥੧॥",
+   "e": "I am blind - O Guru, please let me grasp the hem of Your robe, so that servant Nanak may walk in harmony with You.",
    "heading": false,
    "chosen": false
   }
