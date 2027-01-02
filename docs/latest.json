@@ -1,85 +1,337 @@
 {
- "date": "2027-01-01",
- "kind": "Rahao",
+ "date": "2027-01-02",
+ "kind": "Opening lines",
  "gurmukhi": [
-  "ਮੇਰੇ ਮਨ ਭਜੁ ਰਾਮ ਨਾਮੁ ਸਭਿ ਅਰਥਾ ॥",
-  "ਗੁਰਿ ਪੂਰੈ ਹਰਿ ਨਾਮੁ ਦ੍ਰਿੜਾਇਆ ਬਿਨੁ ਨਾਵੈ ਜੀਵਨੁ ਬਿਰਥਾ ॥ ਰਹਾਉ ॥"
+  "ਮੇਰਾ ਮਨੁ ਰਾਤਾ ਗੁਣ ਰਵੈ ਮਨਿ ਭਾਵੈ ਸੋਈ ॥",
+  "ਗੁਰ ਕੀ ਪਉੜੀ ਸਾਚ ਕੀ ਸਾਚਾ ਸੁਖੁ ਹੋਈ ॥"
  ],
- "english": "O my mind, vibrate the Lord's Name, and all your affairs shall be resolved. The Perfect Guru has implanted the Lord's Name within me; without the Name, life is useless.",
- "raag": "Raag Jaithsree",
- "writer": "Guru Raam Daas Ji",
- "ang": 696,
+ "english": "My mind is imbued with His Glorious Praises; I chant them, and He is pleasing to my mind. Truth is the ladder to the Guru; climbing up to the True Lord, peace is obtained.",
+ "raag": "Raag Soohee",
+ "writer": "Guru Nanak Dev Ji",
+ "ang": 766,
  "checked": true,
  "full": [
   {
-   "g": "ਜੈਤਸਰੀ ਮਹਲਾ ੪ ਘਰੁ ੧ ਚਉਪਦੇ",
-   "e": "Jaitsree, Fourth Mehla, First House, Chau-Padhay:",
+   "g": "ਸੂਹੀ ਮਹਲਾ ੧ ॥",
+   "e": "Soohee, First Mehla:",
    "heading": true,
    "chosen": false
   },
   {
-   "g": "ੴ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ॥",
-   "e": "One Universal Creator God. By The Grace Of The True Guru:",
+   "g": "ਮੇਰਾ ਮਨੁ ਰਾਤਾ ਗੁਣ ਰਵੈ ਮਨਿ ਭਾਵੈ ਸੋਈ ॥",
+   "e": "My mind is imbued with His Glorious Praises; I chant them, and He is pleasing to my mind.",
+   "heading": false,
+   "chosen": true
+  },
+  {
+   "g": "ਗੁਰ ਕੀ ਪਉੜੀ ਸਾਚ ਕੀ ਸਾਚਾ ਸੁਖੁ ਹੋਈ ॥",
+   "e": "Truth is the ladder to the Guru; climbing up to the True Lord, peace is obtained.",
+   "heading": false,
+   "chosen": true
+  },
+  {
+   "g": "ਸੁਖਿ ਸਹਜਿ ਆਵੈ ਸਾਚ ਭਾਵੈ ਸਾਚ ਕੀ ਮਤਿ ਕਿਉ ਟਲੈ ॥",
+   "e": "Celestial peace comes; the Truth pleases me. How could these True Teachings ever be erased?",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਇਸਨਾਨੁ ਦਾਨੁ ਸੁਗਿਆਨੁ ਮਜਨੁ ਆਪਿ ਅਛਲਿਓ ਕਿਉ ਛਲੈ ॥",
+   "e": "He Himself is Undeceivable; how could He ever be deceived by cleansing baths, charity, spiritual wisdom or ritual bathings?",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਪਰਪੰਚ ਮੋਹ ਬਿਕਾਰ ਥਾਕੇ ਕੂੜੁ ਕਪਟੁ ਨ ਦੋਈ ॥",
+   "e": "Fraud, attachment and corruption are taken away, as are falsehood, hypocrisy and duality.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਮੇਰਾ ਮਨੁ ਰਾਤਾ ਗੁਣ ਰਵੈ ਮਨਿ ਭਾਵੈ ਸੋਈ ॥੧॥",
+   "e": "My mind is imbued with His Glorious Praises; I chant them, and He is pleasing to my mind.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਸਾਹਿਬੁ ਸੋ ਸਾਲਾਹੀਐ ਜਿਨਿ ਕਾਰਣੁ ਕੀਆ ॥",
+   "e": "So praise your Lord and Master, who created the creation.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਮੈਲੁ ਲਾਗੀ ਮਨਿ ਮੈਲਿਐ ਕਿਨੈ ਅੰਮ੍ਰਿਤੁ ਪੀਆ ॥",
+   "e": "Filth sticks to the polluted mind; how rare are those who drink in the Ambrosial Nectar.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਮਥਿ ਅੰਮ੍ਰਿਤੁ ਪੀਆ ਇਹੁ ਮਨੁ ਦੀਆ ਗੁਰ ਪਹਿ ਮੋਲੁ ਕਰਾਇਆ ॥",
+   "e": "Churn this Ambrosial Nectar, and drink it in; dedicate this mind to the Guru, and He will value it highly.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਆਪਨੜਾ ਪ੍ਰਭੁ ਸਹਜਿ ਪਛਾਤਾ ਜਾ ਮਨੁ ਸਾਚੈ ਲਾਇਆ ॥",
+   "e": "I intuitively realized my God, when I linked my mind to the True Lord.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਤਿਸੁ ਨਾਲਿ ਗੁਣ ਗਾਵਾ ਜੇ ਤਿਸੁ ਭਾਵਾ ਕਿਉ ਮਿਲੈ ਹੋਇ ਪਰਾਇਆ ॥",
+   "e": "I will sing the Lord's Glorious Praises with Him, if it pleases Him; how could I meet Him by being a stranger to Him?",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਸਾਹਿਬੁ ਸੋ ਸਾਲਾਹੀਐ ਜਿਨਿ ਜਗਤੁ ਉਪਾਇਆ ॥੨॥",
+   "e": "So praise your Lord and Master, who created the creation.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਆਇ ਗਇਆ ਕੀ ਨ ਆਇਓ ਕਿਉ ਆਵੈ ਜਾਤਾ ॥",
+   "e": "When He comes, what else remains behind? How can there be any coming or going then?",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਪ੍ਰੀਤਮ ਸਿਉ ਮਨੁ ਮਾਨਿਆ ਹਰਿ ਸੇਤੀ ਰਾਤਾ ॥",
+   "e": "When the mind is reconciled with its Beloved Lord, it is blended with Him.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਸਾਹਿਬ ਰੰਗਿ ਰਾਤਾ ਸਚ ਕੀ ਬਾਤਾ ਜਿਨਿ ਬਿੰਬ ਕਾ ਕੋਟੁ ਉਸਾਰਿਆ ॥",
+   "e": "True is the speech of one who is imbued with the Love of his Lord and Master, who fashioned the body fortress from a mere bubble.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਪੰਚ ਭੂ ਨਾਇਕੋ ਆਪਿ ਸਿਰੰਦਾ ਜਿਨਿ ਸਚ ਕਾ ਪਿੰਡੁ ਸਵਾਰਿਆ ॥",
+   "e": "He is the Master of the five elements; He Himself is the Creator Lord. He embellished the body with Truth.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਹਮ ਅਵਗਣਿਆਰੇ ਤੂ ਸੁਣਿ ਪਿਆਰੇ ਤੁਧੁ ਭਾਵੈ ਸਚੁ ਸੋਈ ॥",
+   "e": "I am worthless; please hear me, O my Beloved! Whatever pleases You is True.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਆਵਣ ਜਾਣਾ ਨਾ ਥੀਐ ਸਾਚੀ ਮਤਿ ਹੋਈ ॥੩॥",
+   "e": "One who is blessed with true understanding, does not come and go.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਅੰਜਨੁ ਤੈਸਾ ਅੰਜੀਐ ਜੈਸਾ ਪਿਰ ਭਾਵੈ ॥",
+   "e": "Apply such an ointment to your eyes, which is pleasing to your Beloved.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਸਮਝੈ ਸੂਝੈ ਜਾਣੀਐ ਜੇ ਆਪਿ ਜਾਣਾਵੈ ॥",
+   "e": "I realize, understand and know Him, only if He Himself causes me to know Him.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਆਪਿ ਜਾਣਾਵੈ ਮਾਰਗਿ ਪਾਵੈ ਆਪੇ ਮਨੂਆ ਲੇਵਏ ॥",
+   "e": "He Himself shows me the Way, and He Himself leads me to it, attracting my mind.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਕਰਮ ਸੁਕਰਮ ਕਰਾਏ ਆਪੇ ਕੀਮਤਿ ਕਉਣ ਅਭੇਵਏ ॥",
+   "e": "He Himself causes us to do good and bad deeds; who can know the value of the Mysterious Lord?",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਤੰਤੁ ਮੰਤੁ ਪਾਖੰਡੁ ਨ ਜਾਣਾ ਰਾਮੁ ਰਿਦੈ ਮਨੁ ਮਾਨਿਆ ॥",
+   "e": "I know nothing of Tantric spells, magical mantras and hypocritical rituals; enshrining the Lord within my heart, my mind is satisfied.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਅੰਜਨੁ ਨਾਮੁ ਤਿਸੈ ਤੇ ਸੂਝੈ ਗੁਰ ਸਬਦੀ ਸਚੁ ਜਾਨਿਆ ॥੪॥",
+   "e": "The ointment of the Naam, the Name of the Lord, is only understood by one who realizes the Lord, through the Word of the Guru's Shabad.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਸਾਜਨ ਹੋਵਨਿ ਆਪਣੇ ਕਿਉ ਪਰ ਘਰ ਜਾਹੀ ॥",
+   "e": "I have my own friends; why should I go to the home of a stranger?",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਸਾਜਨ ਰਾਤੇ ਸਚ ਕੇ ਸੰਗੇ ਮਨ ਮਾਹੀ ॥",
+   "e": "My friends are imbued with the True Lord; He is with them, in their minds.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਮਨ ਮਾਹਿ ਸਾਜਨ ਕਰਹਿ ਰਲੀਆ ਕਰਮ ਧਰਮ ਸਬਾਇਆ ॥ ਅਠਸਠਿ ਤੀਰਥ ਪੁੰਨ ਪੂਜਾ ਨਾਮੁ ਸਾਚਾ ਭਾਇਆ ॥",
+   "e": "In their minds, these friends celebrate in happiness; all good karma, righteousness and Dharma, the sixty-eight holy places of pilgrimage, charity and worship, are found in the love of the True Name.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਆਪਿ ਸਾਜੇ ਥਾਪਿ ਵੇਖੈ ਤਿਸੈ ਭਾਣਾ ਭਾਇਆ ॥",
+   "e": "He Himself creates, establishes and beholds all, by the Pleasure of His Will.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਸਾਜਨ ਰਾਂਗਿ ਰੰਗੀਲੜੇ ਰੰਗੁ ਲਾਲੁ ਬਣਾਇਆ ॥੫॥",
+   "e": "My friends are happy in the Love of the Lord; they nurture love for their Beloved.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਅੰਧਾ ਆਗੂ ਜੇ ਥੀਐ ਕਿਉ ਪਾਧਰੁ ਜਾਣੈ ॥",
+   "e": "If a blind man is made the leader, how will he know the way?",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਆਪਿ ਮੁਸੈ ਮਤਿ ਹੋਛੀਐ ਕਿਉ ਰਾਹੁ ਪਛਾਣੈ ॥",
+   "e": "He is impaired, and his understanding is inadequate; how will he know the way?",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਕਿਉ ਰਾਹਿ ਜਾਵੈ ਮਹਲੁ ਪਾਵੈ ਅੰਧ ਕੀ ਮਤਿ ਅੰਧਲੀ ॥",
+   "e": "How can he follow the path and reach the Mansion of the Lord's Presence? Blind is the understanding of the blind.",
    "heading": true,
    "chosen": false
   },
   {
-   "g": "ਮੇਰੈ ਹੀਅਰੈ ਰਤਨੁ ਨਾਮੁ ਹਰਿ ਬਸਿਆ ਗੁਰਿ ਹਾਥੁ ਧਰਿਓ ਮੇਰੈ ਮਾਥਾ ॥",
-   "e": "The Jewel of the Lord's Name abides within my heart; the Guru has placed His hand on my forehead.",
+   "g": "ਵਿਣੁ ਨਾਮ ਹਰਿ ਕੇ ਕਛੁ ਨ ਸੂਝੈ ਅੰਧੁ ਬੂਡੌ ਧੰਧਲੀ ॥",
+   "e": "Without the Lord's Name, they cannot see anything; the blind are drowned in worldly entanglements.",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਜਨਮ ਜਨਮ ਕੇ ਕਿਲਬਿਖ ਦੁਖ ਉਤਰੇ ਗੁਰਿ ਨਾਮੁ ਦੀਓ ਰਿਨੁ ਲਾਥਾ ॥੧॥",
-   "e": "The sins and pains of countless incarnations have been cast out. The Guru has blessed me with the Naam, the Name of the Lord, and my debt has been paid off.",
+   "g": "ਦਿਨੁ ਰਾਤਿ ਚਾਨਣੁ ਚਾਉ ਉਪਜੈ ਸਬਦੁ ਗੁਰ ਕਾ ਮਨਿ ਵਸੈ ॥",
+   "e": "Day and night, the Divine Light shines forth and joy wells up, when the Word of the Guru's Shabad abides in the mind.",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਮੇਰੇ ਮਨ ਭਜੁ ਰਾਮ ਨਾਮੁ ਸਭਿ ਅਰਥਾ ॥",
-   "e": "O my mind, vibrate the Lord's Name, and all your affairs shall be resolved.",
-   "heading": false,
-   "chosen": true
-  },
-  {
-   "g": "ਗੁਰਿ ਪੂਰੈ ਹਰਿ ਨਾਮੁ ਦ੍ਰਿੜਾਇਆ ਬਿਨੁ ਨਾਵੈ ਜੀਵਨੁ ਬਿਰਥਾ ॥ ਰਹਾਉ ॥",
-   "e": "The Perfect Guru has implanted the Lord's Name within me; without the Name, life is useless.",
-   "heading": false,
-   "chosen": true
-  },
-  {
-   "g": "ਬਿਨੁ ਗੁਰ ਮੂੜ ਭਏ ਹੈ ਮਨਮੁਖ ਤੇ ਮੋਹ ਮਾਇਆ ਨਿਤ ਫਾਥਾ ॥",
-   "e": "Without the Guru, the self-willed manmukhs are foolish and ignorant; they are forever entangled in emotional attachment to Maya.",
+   "g": "ਕਰ ਜੋੜਿ ਗੁਰ ਪਹਿ ਕਰਿ ਬਿਨੰਤੀ ਰਾਹੁ ਪਾਧਰੁ ਗੁਰੁ ਦਸੈ ॥੬॥",
+   "e": "With your palms pressed together, pray to the Guru to show you the way.",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਤਿਨ ਸਾਧੂ ਚਰਣ ਨ ਸੇਵੇ ਕਬਹੂ ਤਿਨ ਸਭੁ ਜਨਮੁ ਅਕਾਥਾ ॥੨॥",
-   "e": "They never serve the feet of the Holy; their lives are totally useless.",
+   "g": "ਮਨੁ ਪਰਦੇਸੀ ਜੇ ਥੀਐ ਸਭੁ ਦੇਸੁ ਪਰਾਇਆ ॥",
+   "e": "If the man becomes a stranger to God, then all the world becomes a stranger to him.",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਜਿਨ ਸਾਧੂ ਚਰਣ ਸਾਧ ਪਗ ਸੇਵੇ ਤਿਨ ਸਫਲਿਓ ਜਨਮੁ ਸਨਾਥਾ ॥",
-   "e": "Those who serve at the feet of the Holy, the feet of the Holy, their lives are made fruitful, and they belong to the Lord.",
+   "g": "ਕਿਸੁ ਪਹਿ ਖੋਲੑਉ ਗੰਠੜੀ ਦੂਖੀ ਭਰਿ ਆਇਆ ॥",
+   "e": "Unto whom should I tie up and give the bundle of my pains?",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਮੋ ਕਉ ਕੀਜੈ ਦਾਸੁ ਦਾਸ ਦਾਸਨ ਕੋ ਹਰਿ ਦਇਆ ਧਾਰਿ ਜਗੰਨਾਥਾ ॥੩॥",
-   "e": "Make me the slave of the slave of the slaves of the Lord; bless me with Your Mercy, O Lord of the Universe.",
+   "g": "ਦੂਖੀ ਭਰਿ ਆਇਆ ਜਗਤੁ ਸਬਾਇਆ ਕਉਣੁ ਜਾਣੈ ਬਿਧਿ ਮੇਰੀਆ ॥",
+   "e": "The whole world is overflowing with pain and suffering; who can know the state of my inner self?",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਹਮ ਅੰਧੁਲੇ ਗਿਆਨਹੀਨ ਅਗਿਆਨੀ ਕਿਉ ਚਾਲਹ ਮਾਰਗਿ ਪੰਥਾ ॥",
-   "e": "I am blind, ignorant and totally without wisdom; how can I walk on the Path?",
+   "g": "ਆਵਣੇ ਜਾਵਣੇ ਖਰੇ ਡਰਾਵਣੇ ਤੋਟਿ ਨ ਆਵੈ ਫੇਰੀਆ ॥",
+   "e": "Comings and goings are terrible and dreadful; there is no end to the rounds of reincarnation.",
    "heading": false,
    "chosen": false
   },
   {
-   "g": "ਹਮ ਅੰਧੁਲੇ ਕਉ ਗੁਰ ਅੰਚਲੁ ਦੀਜੈ ਜਨ ਨਾਨਕ ਚਲਹ ਮਿਲੰਥਾ ॥੪॥੧॥",
-   "e": "I am blind - O Guru, please let me grasp the hem of Your robe, so that servant Nanak may walk in harmony with You.",
+   "g": "ਨਾਮ ਵਿਹੂਣੇ ਊਣੇ ਝੂਣੇ ਨਾ ਗੁਰਿ ਸਬਦੁ ਸੁਣਾਇਆ ॥",
+   "e": "Without the Naam, he is vacant and sad; he does not listen to the Word of the Guru's Shabad.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਮਨੁ ਪਰਦੇਸੀ ਜੇ ਥੀਐ ਸਭੁ ਦੇਸੁ ਪਰਾਇਆ ॥੭॥",
+   "e": "If the mind becomes a stranger to God, then all the world becomes a stranger to him.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਗੁਰ ਮਹਲੀ ਘਰਿ ਆਪਣੈ ਸੋ ਭਰਪੁਰਿ ਲੀਣਾ ॥",
+   "e": "One who finds the Guru's Mansion within the home of his own being, merges in the All-pervading Lord.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਸੇਵਕੁ ਸੇਵਾ ਤਾਂ ਕਰੇ ਸਚ ਸਬਦਿ ਪਤੀਣਾ ॥",
+   "e": "The sevadar performs selfless service when he is pleased, and confirmed in the True Word of the Shabad.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਸਬਦੇ ਪਤੀਜੈ ਅੰਕੁ ਭੀਜੈ ਸੁ ਮਹਲੁ ਮਹਲਾ ਅੰਤਰੇ ॥",
+   "e": "Confirmed in the Shabad, with her being softened by devotion, the bride dwells in the Mansion of the Lord's Presence, deep within her being.",
+   "heading": true,
+   "chosen": false
+  },
+  {
+   "g": "ਆਪਿ ਕਰਤਾ ਕਰੇ ਸੋਈ ਪ੍ਰਭੁ ਆਪਿ ਅੰਤਿ ਨਿਰੰਤਰੇ ॥",
+   "e": "The Creator Himself creates; God Himself, in the end, is endless.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਗੁਰ ਸਬਦਿ ਮੇਲਾ ਤਾਂ ਸੁਹੇਲਾ ਬਾਜੰਤ ਅਨਹਦ ਬੀਣਾ ॥",
+   "e": "Through the Word of the Guru's Shabad, the mortal is united, and then embellished; the unstruck melody of the sound current resounds.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਗੁਰ ਮਹਲੀ ਘਰਿ ਆਪਣੈ ਸੋ ਭਰਿਪੁਰਿ ਲੀਣਾ ॥੮॥",
+   "e": "One who finds the Guru's Mansion within the home of his own being, merges in the All-pervading Lord.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਕੀਤਾ ਕਿਆ ਸਾਲਾਹੀਐ ਕਰਿ ਵੇਖੈ ਸੋਈ ॥",
+   "e": "Why praise that which is created? Praise instead the One who created it and watches over it.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਤਾ ਕੀ ਕੀਮਤਿ ਨ ਪਵੈ ਜੇ ਲੋਚੈ ਕੋਈ ॥",
+   "e": "His value cannot be estimated, no matter how much one may wish.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਕੀਮਤਿ ਸੋ ਪਾਵੈ ਆਪਿ ਜਾਣਾਵੈ ਆਪਿ ਅਭੁਲੁ ਨ ਭੁਲਏ ॥",
+   "e": "He alone can estimate the Lord's value, whom the Lord Himself causes to know. He is not mistaken; He does not make mistakes.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਜੈ ਜੈ ਕਾਰੁ ਕਰਹਿ ਤੁਧੁ ਭਾਵਹਿ ਗੁਰ ਕੈ ਸਬਦਿ ਅਮੁਲਏ ॥",
+   "e": "He alone celebrates victory, who is pleasing to You, through the Invaluable Word of the Guru's Shabad.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਹੀਣਉ ਨੀਚੁ ਕਰਉ ਬੇਨੰਤੀ ਸਾਚੁ ਨ ਛੋਡਉ ਭਾਈ ॥",
+   "e": "I am lowly and abject - I offer my prayer; may I never forsake the True Name, O Sibling of Destiny.",
+   "heading": false,
+   "chosen": false
+  },
+  {
+   "g": "ਨਾਨਕ ਜਿਨਿ ਕਰਿ ਦੇਖਿਆ ਦੇਵੈ ਮਤਿ ਸਾਈ ॥੯॥੨॥੫॥",
+   "e": "O Nanak, the One who created the creation, watches over it; He alone bestows understanding.",
    "heading": false,
    "chosen": false
   }
